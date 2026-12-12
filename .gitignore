@@ -19,6 +19,7 @@
 !docs/reliable_gate/cached.npz
 !docs/rq4/evidence.npz
 !docs/adaptive_fusion/sharpness.npz
+!docs/semantic_evidence/maps.npz
 *.npy
 *.part
 

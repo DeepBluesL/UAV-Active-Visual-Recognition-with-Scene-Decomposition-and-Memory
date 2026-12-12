@@ -26,3 +26,6 @@ docs/rq4/*.npz binary
 docs/adaptive_fusion/*.json -text
 docs/adaptive_fusion/*.npz binary
 docs/adaptive_fusion/*.gz binary
+docs/semantic_evidence/*.json -text
+docs/semantic_evidence/*.npz binary
+docs/semantic_evidence/*.gz binary

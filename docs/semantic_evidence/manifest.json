@@ -1,0 +1,23 @@
+{
+  "plan": "81093f82a5c4dc9ffd744642ec4d65754ce3523884e88181d298ae74712b2934",
+  "code": "6351aac9bc111650d0642dd7edf35580b01058a540477d25621b2ca09a4452c4",
+  "nested": "7b91dac7d281c65da6399e53447c7cb67a9f9f3b320468df56415950dcf281c0",
+  "torch": "2.14.0+cu130",
+  "sha256": "7bae6d1eb415ce88325f0e70b08f9b157a53e3563130dad189ccdcfb45661a4f",
+  "error": 5.7220458984375e-06,
+  "parent_error": 1.239776611328125e-05,
+  "models": "786f828b77827a27a32626dd786811c879f6089e498beade77019b1464d86b4e",
+  "levels": [
+    128,
+    64,
+    32,
+    16,
+    8,
+    "center",
+    "corners",
+    "top",
+    "bottom",
+    "left",
+    "right"
+  ]
+}

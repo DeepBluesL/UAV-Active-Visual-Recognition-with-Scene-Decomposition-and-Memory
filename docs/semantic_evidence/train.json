@@ -1,0 +1,21 @@
+{
+  "plan": "81093f82a5c4dc9ffd744642ec4d65754ce3523884e88181d298ae74712b2934",
+  "code": "6351aac9bc111650d0642dd7edf35580b01058a540477d25621b2ca09a4452c4",
+  "nested": "7b91dac7d281c65da6399e53447c7cb67a9f9f3b320468df56415950dcf281c0",
+  "torch": "2.14.0+cu130",
+  "files": {
+    "train_0.npz": "7bcbf61bbee0e4f32381db4a8adfc23213c1a921b3585f2a7a4230416dd2eb36",
+    "train_1.npz": "505ea1ab866fbbb102233ba5031a600b28b403d268cf628bdaaf1d26d90893de",
+    "train_2.npz": "77174dfd06d4e3d87f842d14082fcf16d5fc217d36e5349dd584cf2173a439c8",
+    "train_3.npz": "3b1c0b70527db10996d881da74f41f863159b156bd255f57cc0a49a28914ab8e",
+    "train_4.npz": "b7eb0bee6aa19b1e0b9689b8780677937abb0a00fe5c6e3c9d1c9d3c7143df54",
+    "train_5.npz": "b0fb2662cd04a0da74963b58454c467d9a9543fefb3d05d20f569c08cfb86a46"
+  },
+  "error": 5.7220458984375e-06,
+  "projection_error": 1.1444091796875e-05,
+  "levels": [
+    128,
+    32,
+    8
+  ]
+}

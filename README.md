@@ -33,6 +33,8 @@ The [RQ4 experiment](docs/rq4/README.zh-CN.md) changes only the detail available
 
 The [adaptive fusion study](docs/adaptive_fusion/README.zh-CN.md) tests whether disagreement can guide verifier weights. Across five equally weighted resolutions, score-based routing reached 81.824% versus 81.849% for a constant fitted on training data. Adding crop sharpness raised accuracy to 82.105%. Sharpness alone as the weight predictor reached 82.137%, and the joint model showed no clear advantage over the constant on occlusions. Run `./run_adaptive_fusion.ps1` for a paired recount.
 
+The [paired occlusion study](docs/semantic_evidence/README.zh-CN.md) tests spatial support, agreement between views and cross-checks of the proposed classes. Under center and corner masks, the extended model reached 82.051% versus 82.121% for the previous model and 82.289% for a direct sum. A one-sided mask experiment shows why discarding the occluded view can hurt. Run `./run_semantic_evidence.ps1` to reproduce the comparisons.
+
 ### Research reports
 
 - [Classifier transfer](docs/gate_transfer/README.zh-CN.md) compares training targets, two controllers and trajectories truncated to equal move counts.
