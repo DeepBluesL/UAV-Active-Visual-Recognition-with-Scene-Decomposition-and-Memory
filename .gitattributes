@@ -19,3 +19,5 @@ docs/gate_transfer/*.json -text
 docs/gate_transfer/*.npz binary
 docs/conflict_pairs/*.json -text
 docs/conflict_pairs/*.npz binary
+docs/reliable_gate/*.npz binary
+docs/reliable_gate/*.json -text

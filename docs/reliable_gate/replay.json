@@ -1,0 +1,27 @@
+{
+  "sha256": "2a45f68cdab4aed36c1cea472128d012abb2bc236d6d83e1f87762e0c3720dda",
+  "script": "b305f2ebb4fdc1bcc7df31663dec77d24ad16b292b6f1f9bbe2cfd4580bfedd0",
+  "training": "f4fcfdd9e4c64267dc4bdf0319c113e5c1ac01bcc795922bfc46183aa0a5a5f0",
+  "policies": [
+    "active18",
+    "active50",
+    "vertical"
+  ],
+  "methods": [
+    "direct",
+    "sorted",
+    "swap_hp",
+    "swap_ss",
+    "precision",
+    "visual_only",
+    "direct_visual",
+    "own_frame",
+    "projected",
+    "paired"
+  ],
+  "regimes": [
+    "all_train",
+    "omit_hatch_train"
+  ],
+  "source_controls_equal": true
+}

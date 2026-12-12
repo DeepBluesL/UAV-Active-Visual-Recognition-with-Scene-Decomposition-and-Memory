@@ -1,0 +1,19 @@
+# Class reliability under a classifier swap
+
+Exploratory continuation on the already inspected buffered X split. Before fitting a new readout we know the sorting gains, class counts, the Hatchback to Pickup error concentration and the earlier changes in channel sensitivity. No new test set, hyperparameter search or extra seeds.
+
+## Diagnostic
+
+Decompose the 18 to 50 active18 gain by final rescued and harmed class, scene and source seed. For each true class report how often any visible view can supply the right top label and how often the direct gate fails despite that. On identical archived trajectories replay the direct source gate after a simultaneous exchange of just the Hatchback and Pickup coordinates on every old and new score vector. Also exchange Sedan and Sportscar as a comparison. Original candidate labels are always used to score decisions. Exchanges can put probability coordinates out of distribution. Separately compare the class precision of the source and destination upstream classifier on the allowed scene training views. No target-side statistics enter the new gate.
+
+## New readout
+
+Use the frozen source gate trained on independently sorted score vectors. At a conflict compare the current two proposed labels against both observed images. Add the mean visual support difference for the two labels to the gate's new-minus-old logit margin. The coefficient is fixed at one. Use a class-balanced linear ridge model on L2-normalized frozen ImageNet ResNet50 crop embeddings (128 pixels, penalty 1, centered features and targets), calibrated with a single positive temperature using out-of-group scores within each allowed training fold. The same verifier is reused for all upstream classifiers, gates and seeds. It is an additional supervised visual model and requires a crop encoder pass. It cannot introduce a third class into the gate decision.
+
+Report the original and sorted gates, a class precision correction derived from source training observations, a verification-only choice, direct gate with verification, own-frame verification, the paired method, and a lower-cost paired method using only the existing projected raw and SAM features. Include the verifier as a free classifier on the same paths, maximum confidence and mean probability to gauge where any benefit comes from. Do not select the best method retrospectively. On agreements leave the neural gate update unchanged. Missing and repeated frames retain the original overrides.
+
+## Main comparison
+
+Freeze both pretrained upstream pipelines, all trajectories and labels. Reuse the 42/43/44 seed pairs and all three spatial folds. Primary comparison is all nine 18 to 50 seed pairs on active18 hard, excluding starts whose true asset is Hatchback, even if the classifier predicts Hatchback. Average the three source gates' correctness at each target start, without ensembling actions. Compare with both direct and sorted transfer. Report seed-pair signs, all three target-seed gains, paired 95% percentile intervals from 10,000 resamples of background components and leave-one-asset sensitivity. Call a pooled gain stable within this study if all three target-seed gains are positive and the background interval excludes zero on the positive side. Report same-seed and all nine signs separately.
+
+Repeat on simple, reverse direction, controller 50 and vertical sweep. Also report the stricter subset with no predicted Hatchback in any visible observation. Finally refit the source gates and support on training scenes excluding the true Hatchback asset, compare all methods with these same exclusions and fall back to the base gate when either candidate lacks training support. Upstream classification and acquisition remain five-class and fixed in that check. All gates and support models must be fitted before new endpoint scoring. No inference of previously unseen vehicle instances or claims of universal improvement.

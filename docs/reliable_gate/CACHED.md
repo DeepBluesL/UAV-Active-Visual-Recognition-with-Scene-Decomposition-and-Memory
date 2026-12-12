@@ -1,0 +1,5 @@
+# Follow-up with the existing feature extractors
+
+The primary all-training hard result excluding Hatchback was 82.65% for the crop-assisted gate and 82.66% for visual verification alone. The direct and sorted gates were 81.12% and 81.35%. The projected 128-feature control was 81.58%. This follow-up asks if an extra crop encoder pass is necessary and if a gate adds value when verification is weaker.
+
+Use the same two recorded 2,048-dimensional frozen raw and SAM features already computed for the controller, before random projection. Normalize each half per frame and concatenate with equal weight. Use exactly the same ridge fit, group calibration, coefficient and shared test trajectories. Compare sorted plus paired verification with the two restricted controls (visual verification alone and direct gate plus verification), sorted transfer, and unrestricted visual readout. Check both training regimes and transfer directions. An additional label-trained linear classifier is still required. No new image encoder or extra seeds. Treat this experiment, the attribution of errors to available candidates and counts of required verification calls as post hoc.

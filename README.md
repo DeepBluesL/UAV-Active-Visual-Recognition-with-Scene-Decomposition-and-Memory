@@ -27,6 +27,8 @@ The [paired evidence study](docs/conflict_pairs/README.zh-CN.md) follows the fir
 
 When transferring a gate trained with ResNet18 to ResNet50 on ResNet18 trajectories, sorting each probability vector improved accuracy by 1.66 percentage points across nine seed pairs. Excluding Hatchback reduced the gain to 0.24 points, with a background-group interval spanning zero. Run `./run_conflict_pairs.ps1` to recount the study from the included records.
 
+The [Hatchback exclusion study](docs/reliable_gate/README.zh-CN.md) traces 2,003 of the 2,259 net gains to Hatchback. On the other four classes, adding a crop verifier to the sorted gate raised hard accuracy from 81.35% to 82.65% across all nine seed pairs. The verifier alone reached 82.66%. Reusing existing raw and SAM features instead raised accuracy to 81.71%, but the gain was uncertain when we also excluded Hatchback from downstream training. Run `./run_reliable_gate.ps1` to recount both comparisons.
+
 ### Research reports
 
 - [Classifier transfer](docs/gate_transfer/README.zh-CN.md) compares training targets, two controllers and trajectories truncated to equal move counts.

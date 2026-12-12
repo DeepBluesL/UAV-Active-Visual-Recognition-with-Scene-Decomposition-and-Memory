@@ -2,6 +2,8 @@
 
 **[English](README.md) | 简体中文**
 
+**[去掉 Hatchback 后的三种子门控消融](docs/reliable_gate/README.zh-CN.md)**　排序门控比直接迁移净增 2,259 次正确判断，其中 2,003 次来自 Hatchback。在 hard 其余四类上，排序门控从 ResNet18 迁移到 ResNet50 准确率为 81.35%，加裁剪图核验后升至 82.65%，九种种子配对全部提升。单用裁剪图核验就达到 82.66%。复用已有原图和 SAM 特征的组合为 81.71%，进一步去掉下游训练中的 Hatchback 后，增益区间跨零。运行 `./run_reliable_gate.ps1` 可复算。
+
 **[When the Conflicts Change · 主动视觉证据选择的配对实验](docs/conflict_pairs/README.zh-CN.md)**　在 ResNet18 选路的 hard 子集，两套分类器共同发生冲突的 6,072 条记录中，只有 36.00% 在同一步遇到相同的有序类别对。将 ResNet18 门控迁移至 ResNet50 时，分开排序概率使准确率提高 1.66 个百分点。移除 Hatchback 后只剩 0.24 个百分点，区间跨零。运行 `./run_conflict_pairs.ps1` 可复算首次冲突、监督替换和跨种子迁移结果。
 
 **[门控的类别规则能否跨分类器迁移？](docs/gate_transfer/README.zh-CN.md)**　三种子严格 X 实验中，ResNet18 与 ResNet50 在 hard 上的门控与 Pickup 规则一致率相差 10.32 个百分点。只比较同一路径上两者都发生冲突的起点，差距缩至 3.84 个百分点。报告包含双控制器、等步数对照和识别准确率。
