@@ -23,3 +23,6 @@ docs/reliable_gate/*.npz binary
 docs/reliable_gate/*.json -text
 docs/rq4/*.json -text
 docs/rq4/*.npz binary
+docs/adaptive_fusion/*.json -text
+docs/adaptive_fusion/*.npz binary
+docs/adaptive_fusion/*.gz binary

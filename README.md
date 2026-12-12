@@ -31,6 +31,8 @@ The [Hatchback exclusion study](docs/reliable_gate/README.zh-CN.md) traces 2,003
 
 The [RQ4 experiment](docs/rq4/README.zh-CN.md) changes only the detail available to the crop verifier. Reducing the crop from 128 to 16 pixels cost the verifier 4.99 percentage points on the same four classes. Fusion lost 1.03 points. At 32 pixels, fusion beat the verifier by 1.42 points and the sorted gate by 0.73 points. At 8 pixels, it matched the gate within 0.01 points. Run `./run_rq4.ps1` to verify the paired results and equal-area occlusion controls.
 
+The [adaptive fusion study](docs/adaptive_fusion/README.zh-CN.md) tests whether disagreement can guide verifier weights. Across five equally weighted resolutions, score-based routing reached 81.824% versus 81.849% for a constant fitted on training data. Adding crop sharpness raised accuracy to 82.105%. Sharpness alone as the weight predictor reached 82.137%, and the joint model showed no clear advantage over the constant on occlusions. Run `./run_adaptive_fusion.ps1` for a paired recount.
+
 ### Research reports
 
 - [Classifier transfer](docs/gate_transfer/README.zh-CN.md) compares training targets, two controllers and trajectories truncated to equal move counts.
