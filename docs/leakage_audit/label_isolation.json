@@ -1,0 +1,268 @@
+{
+  "development": [
+    {
+      "seed": 42,
+      "archived_and_poisoned_train_inputs_match": true,
+      "gate_examples_sha256": "9b741eb92a3936e0793d4bd1c564f6b631124d32e5608bb714029223c0c3f161",
+      "gain_examples_sha256": "d6c7a37f7fa501da079f996a3a02ad539dd8cacc9bfe53f4f8d9eb74d61617ce"
+    },
+    {
+      "seed": 43,
+      "archived_and_poisoned_train_inputs_match": true,
+      "gate_examples_sha256": "cef9afdff1a5831a6b2ed6408caa1f0369ba693028c5cb26254e58d3908234a3",
+      "gain_examples_sha256": "d6c7a37f7fa501da079f996a3a02ad539dd8cacc9bfe53f4f8d9eb74d61617ce"
+    },
+    {
+      "seed": 44,
+      "archived_and_poisoned_train_inputs_match": true,
+      "gate_examples_sha256": "9b0240886e2e29847a5374f581e98ee71f7d082cccd83737bf3f73cb33cfca0a",
+      "gain_examples_sha256": "d6c7a37f7fa501da079f996a3a02ad539dd8cacc9bfe53f4f8d9eb74d61617ce"
+    },
+    {
+      "seed": 45,
+      "archived_and_poisoned_train_inputs_match": true,
+      "gate_examples_sha256": "d3bfff890b933d901db63b0510ddff8bd6113b59465e4c4004586f5b3c514daa",
+      "gain_examples_sha256": "d6c7a37f7fa501da079f996a3a02ad539dd8cacc9bfe53f4f8d9eb74d61617ce"
+    },
+    {
+      "seed": 46,
+      "archived_and_poisoned_train_inputs_match": true,
+      "gate_examples_sha256": "64ba2ced1443081d0c0507be8b6691cbafc8973f7dd3c9a5315f3f6f23d34313",
+      "gain_examples_sha256": "d6c7a37f7fa501da079f996a3a02ad539dd8cacc9bfe53f4f8d9eb74d61617ce"
+    }
+  ],
+  "final": [
+    {
+      "seed": 42,
+      "archived_and_poisoned_train_inputs_match": true,
+      "gate_examples_sha256": "1d4eccca0b298866666b56cc47ae904db2dc8582d8f81b1c5e19e22912764749",
+      "gain_examples_sha256": "60c4cbfd0e1afebbea31415a80b0a9ed8e99856291d6480a656cfbbeb30461a7"
+    },
+    {
+      "seed": 43,
+      "archived_and_poisoned_train_inputs_match": true,
+      "gate_examples_sha256": "16414c41c5870eb0cb0af91553f0e8531e1b5e22a2a37ee9e15125ec1cd0f222",
+      "gain_examples_sha256": "60c4cbfd0e1afebbea31415a80b0a9ed8e99856291d6480a656cfbbeb30461a7"
+    },
+    {
+      "seed": 44,
+      "archived_and_poisoned_train_inputs_match": true,
+      "gate_examples_sha256": "cdeac1dc83304454c9f1715a26dd9abac374f338ffb8b61f2e7e5f21ad281567",
+      "gain_examples_sha256": "60c4cbfd0e1afebbea31415a80b0a9ed8e99856291d6480a656cfbbeb30461a7"
+    },
+    {
+      "seed": 45,
+      "archived_and_poisoned_train_inputs_match": true,
+      "gate_examples_sha256": "f7eb5236856f2bd1b9bbae3354a7802c50871e017cf25fe373d54e1e7a4de583",
+      "gain_examples_sha256": "60c4cbfd0e1afebbea31415a80b0a9ed8e99856291d6480a656cfbbeb30461a7"
+    },
+    {
+      "seed": 46,
+      "archived_and_poisoned_train_inputs_match": true,
+      "gate_examples_sha256": "d6a7251fb4e1af7a6a24e830a2fa3284121ab6a34426069e7808e864e7a808b3",
+      "gain_examples_sha256": "60c4cbfd0e1afebbea31415a80b0a9ed8e99856291d6480a656cfbbeb30461a7"
+    }
+  ],
+  "test": [
+    {
+      "archive": "42_simple_gain_final_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "42_simple_gain_full_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "42_simple_gain_gate_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "42_simple_joint_reference_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "42_hard_gain_final_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "42_hard_gain_full_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "42_hard_gain_gate_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "42_hard_joint_reference_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "43_simple_gain_final_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "43_simple_gain_full_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "43_simple_gain_gate_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "43_simple_joint_reference_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "43_hard_gain_final_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "43_hard_gain_full_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "43_hard_gain_gate_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "43_hard_joint_reference_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "44_simple_gain_final_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "44_simple_gain_full_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "44_simple_gain_gate_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "44_simple_joint_reference_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "44_hard_gain_final_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "44_hard_gain_full_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "44_hard_gain_gate_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "44_hard_joint_reference_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "45_simple_gain_final_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "45_simple_gain_full_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "45_simple_gain_gate_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "45_simple_joint_reference_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "45_hard_gain_final_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "45_hard_gain_full_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "45_hard_gain_gate_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "45_hard_joint_reference_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "46_simple_gain_final_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "46_simple_gain_full_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "46_simple_gain_gate_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "46_simple_joint_reference_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "46_hard_gain_final_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "46_hard_gain_full_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "46_hard_gain_gate_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    },
+    {
+      "archive": "46_hard_joint_reference_40.npz",
+      "changed_labels": 15125,
+      "other_arrays_unchanged": true
+    }
+  ]
+}

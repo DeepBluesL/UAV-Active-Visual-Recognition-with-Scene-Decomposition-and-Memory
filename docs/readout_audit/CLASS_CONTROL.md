@@ -1,0 +1,7 @@
+# Exploratory class-bias control
+
+The primary hard-split audit revealed that all five negative scene effects belong to the same filename asset, Pickup. The following comparison was specified after observing that pattern. Both evaluation splits were studied earlier in the project. Neither is a new confirmation set.
+
+Rank the five class predictions by visible single-frame precision on the original ten validation scenes (the last two training scenes in each class block). These scenes were subsequently included when fitting the final learned gate. Give each of the ten scenes all 605 views, exclude Unknown predictions, break ties by the smallest class index, and report all five denominators. Fix the lowest-precision predicted class globally.
+
+At each first visit with visible evidence, use the new frame unless its predicted class is the fixed lowest-precision class and the previously held visible frame predicts another class. Forced initialization, Unknown and repeats follow the existing binary protocol. Do not feed the true class, scores from future exposures, or scene ID to this rule. Evaluate it, rule_latest and gate2_full on all gain_full/40 m records in both hard and simple. Report seed-by-scene counts, agreement, paired change, gate rescues/harms involving an old latest prediction of the lowest-precision class, and conditional counts by true class. This is a deliberately restricted explanation test. Do not swap the rule if another class or threshold works better.

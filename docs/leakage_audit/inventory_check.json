@@ -1,0 +1,245 @@
+{
+  "classifier_manifests": {
+    "42": {
+      "n_train": 2420,
+      "n_val": 605,
+      "distinct_key_overlap": 0,
+      "val_with_same_asset_immediate_training_neighbor": 605,
+      "histogram_neighbors": {
+        "4": 204,
+        "3": 124,
+        "6": 59,
+        "2": 29,
+        "5": 184,
+        "1": 5
+      },
+      "best_internal_val_accuracy": 1.0
+    },
+    "47": {
+      "n_train": 2420,
+      "n_val": 605,
+      "distinct_key_overlap": 0,
+      "val_with_same_asset_immediate_training_neighbor": 604,
+      "histogram_neighbors": {
+        "3": 116,
+        "5": 194,
+        "4": 196,
+        "2": 34,
+        "6": 61,
+        "1": 3,
+        "0": 1
+      },
+      "best_internal_val_accuracy": 1.0
+    },
+    "48": {
+      "n_train": 2420,
+      "n_val": 605,
+      "distinct_key_overlap": 0,
+      "val_with_same_asset_immediate_training_neighbor": 605,
+      "histogram_neighbors": {
+        "5": 180,
+        "4": 225,
+        "6": 69,
+        "3": 105,
+        "2": 23,
+        "1": 3
+      },
+      "best_internal_val_accuracy": 1.0
+    },
+    "49": {
+      "n_train": 2420,
+      "n_val": 605,
+      "distinct_key_overlap": 0,
+      "val_with_same_asset_immediate_training_neighbor": 605,
+      "histogram_neighbors": {
+        "5": 181,
+        "4": 218,
+        "6": 70,
+        "3": 108,
+        "1": 4,
+        "2": 24
+      },
+      "best_internal_val_accuracy": 1.0
+    }
+  },
+  "groups": {
+    "hard": {
+      "n": 15125,
+      "visible": 14972,
+      "assets": [
+        "SM_Hatchback_11",
+        "SM_Pickup_5",
+        "SM_SUV_01a_17",
+        "SM_Sedan_01a_14",
+        "SM_SportsCar_2"
+      ],
+      "distinct_xyz": 605
+    },
+    "scene00": {
+      "n": 605,
+      "visible": 605,
+      "assets": [
+        "SM_Sedan_01a_14"
+      ],
+      "distinct_xyz": 605
+    },
+    "simple": {
+      "n": 15125,
+      "visible": 14067,
+      "assets": [
+        "SM_Hatchback_11",
+        "SM_Pickup_5",
+        "SM_SUV_01a_17",
+        "SM_Sedan_01a_14",
+        "SM_SportsCar_2"
+      ],
+      "distinct_xyz": 605
+    },
+    "development": {
+      "n": 54450,
+      "visible": 51325,
+      "assets": [
+        "SM_Hatchback_11",
+        "SM_Pickup_5",
+        "SM_SUV_01a_17",
+        "SM_Sedan_01a_14",
+        "SM_SportsCar_2"
+      ],
+      "distinct_xyz": 605
+    },
+    "validation": {
+      "n": 6050,
+      "visible": 5765,
+      "assets": [
+        "SM_Hatchback_11",
+        "SM_Pickup_5",
+        "SM_SUV_01a_17",
+        "SM_Sedan_01a_14",
+        "SM_SportsCar_2"
+      ],
+      "distinct_xyz": 605
+    },
+    "alias": {
+      "n": 12,
+      "visible": 12,
+      "assets": [
+        "SM_Sedan_01a_14"
+      ],
+      "distinct_xyz": 12
+    },
+    "train_605": {
+      "n": 3025,
+      "visible": 3025,
+      "assets": [
+        "SM_Hatchback_11",
+        "SM_Pickup_5",
+        "SM_SUV_01a_17",
+        "SM_Sedan_01a_14",
+        "SM_SportsCar_2"
+      ],
+      "distinct_xyz": 605
+    }
+  },
+  "exact_overlapping_unique_keys": {
+    "file_bytes_sha256": {
+      "alias AND development": 12,
+      "alias AND hard": 0,
+      "alias AND scene00": 0,
+      "alias AND simple": 0,
+      "alias AND train_605": 0,
+      "alias AND validation": 0,
+      "development AND hard": 0,
+      "development AND scene00": 0,
+      "development AND simple": 0,
+      "development AND train_605": 0,
+      "development AND validation": 0,
+      "hard AND scene00": 0,
+      "hard AND simple": 0,
+      "hard AND train_605": 0,
+      "hard AND validation": 0,
+      "scene00 AND simple": 0,
+      "scene00 AND train_605": 0,
+      "scene00 AND validation": 0,
+      "simple AND train_605": 0,
+      "simple AND validation": 0,
+      "train_605 AND validation": 0
+    },
+    "rgb_sha256": {
+      "alias AND development": 12,
+      "alias AND hard": 0,
+      "alias AND scene00": 0,
+      "alias AND simple": 0,
+      "alias AND train_605": 0,
+      "alias AND validation": 0,
+      "development AND hard": 0,
+      "development AND scene00": 0,
+      "development AND simple": 0,
+      "development AND train_605": 0,
+      "development AND validation": 0,
+      "hard AND scene00": 0,
+      "hard AND simple": 0,
+      "hard AND train_605": 0,
+      "hard AND validation": 0,
+      "scene00 AND simple": 0,
+      "scene00 AND train_605": 0,
+      "scene00 AND validation": 0,
+      "simple AND train_605": 0,
+      "simple AND validation": 0,
+      "train_605 AND validation": 0
+    },
+    "crop_rgb_sha256": {
+      "alias AND development": 12,
+      "alias AND hard": 0,
+      "alias AND scene00": 0,
+      "alias AND simple": 0,
+      "alias AND train_605": 0,
+      "alias AND validation": 0,
+      "development AND hard": 0,
+      "development AND scene00": 0,
+      "development AND simple": 0,
+      "development AND train_605": 0,
+      "development AND validation": 0,
+      "hard AND scene00": 0,
+      "hard AND simple": 0,
+      "hard AND train_605": 0,
+      "hard AND validation": 0,
+      "scene00 AND simple": 0,
+      "scene00 AND train_605": 605,
+      "scene00 AND validation": 0,
+      "simple AND train_605": 0,
+      "simple AND validation": 0,
+      "train_605 AND validation": 0
+    },
+    "filename": {
+      "alias AND development": 0,
+      "alias AND hard": 0,
+      "alias AND scene00": 0,
+      "alias AND simple": 0,
+      "alias AND train_605": 0,
+      "alias AND validation": 0,
+      "development AND hard": 0,
+      "development AND scene00": 0,
+      "development AND simple": 0,
+      "development AND train_605": 0,
+      "development AND validation": 0,
+      "hard AND scene00": 0,
+      "hard AND simple": 0,
+      "hard AND train_605": 0,
+      "hard AND validation": 0,
+      "scene00 AND simple": 0,
+      "scene00 AND train_605": 0,
+      "scene00 AND validation": 0,
+      "simple AND train_605": 0,
+      "simple AND validation": 0,
+      "train_605 AND validation": 0
+    }
+  },
+  "aliases": {
+    "scene_ids": [
+      104
+    ],
+    "n": 12,
+    "same_file_bytes": 12,
+    "same_rgb": 12
+  }
+}

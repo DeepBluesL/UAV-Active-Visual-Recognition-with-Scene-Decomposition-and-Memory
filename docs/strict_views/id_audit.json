@@ -1,0 +1,106 @@
+{
+  "completed": [
+    {
+      "run": "x0_42",
+      "fit_count": 25845,
+      "up_fit_count": 1650,
+      "evaluation_count": 11000
+    },
+    {
+      "run": "x1_42",
+      "fit_count": 21439,
+      "up_fit_count": 1375,
+      "evaluation_count": 11000
+    },
+    {
+      "run": "x2_42",
+      "fit_count": 29933,
+      "up_fit_count": 1925,
+      "evaluation_count": 8250
+    },
+    {
+      "run": "x0_43",
+      "fit_count": 25845,
+      "up_fit_count": 1650,
+      "evaluation_count": 11000
+    },
+    {
+      "run": "x1_43",
+      "fit_count": 21439,
+      "up_fit_count": 1375,
+      "evaluation_count": 11000
+    },
+    {
+      "run": "x2_43",
+      "fit_count": 29933,
+      "up_fit_count": 1925,
+      "evaluation_count": 8250
+    },
+    {
+      "run": "x0_44",
+      "fit_count": 25845,
+      "up_fit_count": 1650,
+      "evaluation_count": 11000
+    },
+    {
+      "run": "x1_44",
+      "fit_count": 21439,
+      "up_fit_count": 1375,
+      "evaluation_count": 11000
+    },
+    {
+      "run": "x2_44",
+      "fit_count": 29933,
+      "up_fit_count": 1925,
+      "evaluation_count": 8250
+    },
+    {
+      "run": "y0_42",
+      "fit_count": 25482,
+      "up_fit_count": 1650,
+      "evaluation_count": 11000
+    },
+    {
+      "run": "y1_42",
+      "fit_count": 20609,
+      "up_fit_count": 1375,
+      "evaluation_count": 11000
+    },
+    {
+      "run": "y2_42",
+      "fit_count": 30716,
+      "up_fit_count": 1925,
+      "evaluation_count": 8250
+    },
+    {
+      "run": "matched0_42",
+      "fit_count": 25845,
+      "up_fit_count": 1650,
+      "evaluation_count": 11000
+    },
+    {
+      "run": "matched1_42",
+      "fit_count": 21439,
+      "up_fit_count": 1375,
+      "evaluation_count": 11000
+    },
+    {
+      "run": "matched2_42",
+      "fit_count": 29933,
+      "up_fit_count": 1925,
+      "evaluation_count": 8250
+    }
+  ],
+  "missing": [],
+  "expected_run_count": 15,
+  "complete_repeats": [
+    "x_42",
+    "x_43",
+    "x_44",
+    "y_42",
+    "matched_42"
+  ],
+  "raw_scenes": 150,
+  "views_per_scene": 605,
+  "partial": false
+}

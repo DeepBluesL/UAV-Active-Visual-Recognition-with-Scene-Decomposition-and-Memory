@@ -1,0 +1,222 @@
+{
+  "hard": {
+    "old_42": {
+      "n": 15125,
+      "conflicts": 2645,
+      "first_match": 2599,
+      "same_on_conflicts": 2597,
+      "same": 15077,
+      "gate_correct": 13847,
+      "pickup_correct": 13847
+    },
+    "old_43": {
+      "n": 15125,
+      "conflicts": 2683,
+      "first_match": 2628,
+      "same_on_conflicts": 2616,
+      "same": 15058,
+      "gate_correct": 13895,
+      "pickup_correct": 13900
+    },
+    "old_44": {
+      "n": 15125,
+      "conflicts": 2620,
+      "first_match": 2575,
+      "same_on_conflicts": 2569,
+      "same": 15074,
+      "gate_correct": 13889,
+      "pickup_correct": 13890
+    },
+    "old_45": {
+      "n": 15125,
+      "conflicts": 2680,
+      "first_match": 2631,
+      "same_on_conflicts": 2630,
+      "same": 15075,
+      "gate_correct": 13902,
+      "pickup_correct": 13902
+    },
+    "old_46": {
+      "n": 15125,
+      "conflicts": 2771,
+      "first_match": 2712,
+      "same_on_conflicts": 2706,
+      "same": 15060,
+      "gate_correct": 13893,
+      "pickup_correct": 13886
+    },
+    "x_42": {
+      "n": 15125,
+      "conflicts": 3655,
+      "first_match": 2687,
+      "same_on_conflicts": 2709,
+      "same": 14179,
+      "gate_correct": 11757,
+      "pickup_correct": 11563
+    },
+    "x_43": {
+      "n": 15125,
+      "conflicts": 3467,
+      "first_match": 2481,
+      "same_on_conflicts": 2483,
+      "same": 14141,
+      "gate_correct": 11680,
+      "pickup_correct": 11411
+    },
+    "x_44": {
+      "n": 15125,
+      "conflicts": 3302,
+      "first_match": 2344,
+      "same_on_conflicts": 2333,
+      "same": 14156,
+      "gate_correct": 11820,
+      "pickup_correct": 11587
+    },
+    "y_42": {
+      "n": 15125,
+      "conflicts": 3376,
+      "first_match": 2769,
+      "same_on_conflicts": 2738,
+      "same": 14487,
+      "gate_correct": 12077,
+      "pickup_correct": 11963
+    },
+    "old_5_seeds": {
+      "n": 75625,
+      "conflicts": 13399,
+      "first_match": 13145,
+      "same_on_conflicts": 13118,
+      "same": 75344,
+      "gate_correct": 69426,
+      "pickup_correct": 69425
+    },
+    "old_3_seeds": {
+      "n": 45375,
+      "conflicts": 7948,
+      "first_match": 7802,
+      "same_on_conflicts": 7782,
+      "same": 45209,
+      "gate_correct": 41631,
+      "pickup_correct": 41637
+    },
+    "x_3_seeds": {
+      "n": 45375,
+      "conflicts": 10424,
+      "first_match": 7512,
+      "same_on_conflicts": 7525,
+      "same": 42476,
+      "gate_correct": 35257,
+      "pickup_correct": 34561
+    }
+  },
+  "simple": {
+    "old_42": {
+      "n": 15125,
+      "conflicts": 3346,
+      "first_match": 3294,
+      "same_on_conflicts": 3304,
+      "same": 15083,
+      "gate_correct": 14163,
+      "pickup_correct": 14153
+    },
+    "old_43": {
+      "n": 15125,
+      "conflicts": 3320,
+      "first_match": 3265,
+      "same_on_conflicts": 3270,
+      "same": 15075,
+      "gate_correct": 14179,
+      "pickup_correct": 14160
+    },
+    "old_44": {
+      "n": 15125,
+      "conflicts": 3288,
+      "first_match": 3238,
+      "same_on_conflicts": 3243,
+      "same": 15080,
+      "gate_correct": 14130,
+      "pickup_correct": 14119
+    },
+    "old_45": {
+      "n": 15125,
+      "conflicts": 3335,
+      "first_match": 3274,
+      "same_on_conflicts": 3281,
+      "same": 15071,
+      "gate_correct": 14154,
+      "pickup_correct": 14145
+    },
+    "old_46": {
+      "n": 15125,
+      "conflicts": 3286,
+      "first_match": 3232,
+      "same_on_conflicts": 3237,
+      "same": 15076,
+      "gate_correct": 14137,
+      "pickup_correct": 14131
+    },
+    "x_42": {
+      "n": 15125,
+      "conflicts": 3850,
+      "first_match": 2938,
+      "same_on_conflicts": 2961,
+      "same": 14236,
+      "gate_correct": 12085,
+      "pickup_correct": 11817
+    },
+    "x_43": {
+      "n": 15125,
+      "conflicts": 3638,
+      "first_match": 2697,
+      "same_on_conflicts": 2734,
+      "same": 14221,
+      "gate_correct": 12021,
+      "pickup_correct": 11557
+    },
+    "x_44": {
+      "n": 15125,
+      "conflicts": 3722,
+      "first_match": 2634,
+      "same_on_conflicts": 2684,
+      "same": 14087,
+      "gate_correct": 12111,
+      "pickup_correct": 11727
+    },
+    "y_42": {
+      "n": 15125,
+      "conflicts": 3362,
+      "first_match": 2665,
+      "same_on_conflicts": 2655,
+      "same": 14418,
+      "gate_correct": 10877,
+      "pickup_correct": 10747
+    },
+    "old_5_seeds": {
+      "n": 75625,
+      "conflicts": 16575,
+      "first_match": 16303,
+      "same_on_conflicts": 16335,
+      "same": 75385,
+      "gate_correct": 70763,
+      "pickup_correct": 70708
+    },
+    "old_3_seeds": {
+      "n": 45375,
+      "conflicts": 9954,
+      "first_match": 9797,
+      "same_on_conflicts": 9817,
+      "same": 45238,
+      "gate_correct": 42472,
+      "pickup_correct": 42432
+    },
+    "x_3_seeds": {
+      "n": 45375,
+      "conflicts": 11210,
+      "first_match": 8269,
+      "same_on_conflicts": 8379,
+      "same": 42544,
+      "gate_correct": 36217,
+      "pickup_correct": 35101
+    }
+  }
+}

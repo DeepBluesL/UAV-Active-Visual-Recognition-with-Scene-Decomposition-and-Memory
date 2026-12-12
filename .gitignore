@@ -7,6 +7,12 @@
 *.pth
 *.ckpt
 *.npz
+!docs/strict_views/predictions.npz
+!docs/strict_views/walks.npz
+!docs/gate_shift/axis.npz
+!docs/gate_shift/targets.npz
+!docs/gate_transfer/decisions.npz
+!docs/gate_transfer/paths.npz
 *.npy
 *.part
 

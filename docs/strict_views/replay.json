@@ -1,0 +1,29 @@
+{
+  "test_png": 30250,
+  "test_rgb_inputs": 121000,
+  "upstream_png": 3025,
+  "scene_box_rows": 90750,
+  "network_probability_rows": 1187006,
+  "tree_probability_rows": 1058750,
+  "max_abs": 0.0,
+  "top1_disagreements": 0,
+  "atol": 0.0001,
+  "folds": [
+    "x0_42",
+    "x1_42",
+    "x2_42",
+    "x0_43",
+    "x1_43",
+    "x2_43",
+    "x0_44",
+    "x1_44",
+    "x2_44",
+    "y0_42",
+    "y1_42",
+    "y2_42",
+    "matched0_42",
+    "matched1_42",
+    "matched2_42"
+  ],
+  "script_sha256": "03ebbb446d8adaba4810e85e22c65162554171401e5440106cb025bade762382"
+}

@@ -1,0 +1,521 @@
+{
+  "protocol": "Compare every unordered scene pair over 605 aligned positions. Reduce to 8x8 RGB by block means, keep outer 28 blocks, find median RMS on the 0 to 255 scale. Verify candidates below 5 in original RGB outside both boxes expanded by 8 pixels. Threshold exploratory.",
+  "n_pairs": 11175,
+  "per_test": {
+    "hard": {
+      "screen_count": 2500,
+      "median_lt_threshold": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0
+      },
+      "nearest_unflagged": {
+        "a": 60,
+        "b": 94,
+        "partition_a": "hard",
+        "partition_b": "development",
+        "median_border_rms": 19.264450073242188,
+        "max_border_rms": 42.60812759399414,
+        "n_border_le5": 0
+      }
+    },
+    "simple": {
+      "screen_count": 2500,
+      "median_lt_threshold": {
+        "1": 6,
+        "2": 6,
+        "5": 6,
+        "10": 7
+      },
+      "nearest_unflagged": {
+        "a": 19,
+        "b": 84,
+        "partition_a": "validation",
+        "partition_b": "simple",
+        "median_border_rms": 5.082650184631348,
+        "max_border_rms": 14.56594181060791,
+        "n_border_le5": 282
+      }
+    }
+  },
+  "clusters": [
+    {
+      "a": 83,
+      "b": 103,
+      "partition_a": "simple",
+      "partition_b": "development",
+      "median_border_rms": 0.0,
+      "max_border_rms": 0.809173583984375,
+      "n_border_le5": 605,
+      "unmasked_pixel_equal_pct": 93.65953214293391,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        0.028168369339562415,
+        0.17110936629490417,
+        0.5578362808633335,
+        1.1255097421719225
+      ],
+      "unmasked_views_rms_le5": 605,
+      "full_views_rms_le5": 183,
+      "both_empty": 89,
+      "different_class": true
+    },
+    {
+      "a": 41,
+      "b": 104,
+      "partition_a": "development",
+      "partition_b": "development",
+      "median_border_rms": 0.0,
+      "max_border_rms": 0.7154752016067505,
+      "n_border_le5": 605,
+      "unmasked_pixel_equal_pct": 90.25423945743327,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        0.10693523489353847,
+        0.41711017194844935,
+        0.94808598740455,
+        1.7531362656084142
+      ],
+      "unmasked_views_rms_le5": 605,
+      "full_views_rms_le5": 85,
+      "both_empty": 5,
+      "different_class": true
+    },
+    {
+      "a": 53,
+      "b": 106,
+      "partition_a": "simple",
+      "partition_b": "development",
+      "median_border_rms": 0.0,
+      "max_border_rms": 0.9759000539779663,
+      "n_border_le5": 605,
+      "unmasked_pixel_equal_pct": 91.89576085503496,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        0.01900328062412295,
+        0.16009797226607528,
+        0.6357281068618619,
+        1.4007074232679881
+      ],
+      "unmasked_views_rms_le5": 605,
+      "full_views_rms_le5": 134,
+      "both_empty": 78,
+      "different_class": true
+    },
+    {
+      "a": 72,
+      "b": 126,
+      "partition_a": "development",
+      "partition_b": "development",
+      "median_border_rms": 0.0,
+      "max_border_rms": 0.5345224738121033,
+      "n_border_le5": 605,
+      "unmasked_pixel_equal_pct": 92.12467228651582,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        0.08706043834212555,
+        0.22521103440446846,
+        0.5177324003778311,
+        0.8388553085518373
+      ],
+      "unmasked_views_rms_le5": 605,
+      "full_views_rms_le5": 197,
+      "both_empty": 0,
+      "different_class": true
+    },
+    {
+      "a": 33,
+      "b": 84,
+      "partition_a": "development",
+      "partition_b": "simple",
+      "median_border_rms": 0.10910894721746445,
+      "max_border_rms": 2.0615527629852295,
+      "n_border_le5": 605,
+      "unmasked_pixel_equal_pct": 90.97730136380143,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        0.011048543456039804,
+        1.03521839119898,
+        1.8033348936077551,
+        2.4837058262748353
+      ],
+      "unmasked_views_rms_le5": 605,
+      "full_views_rms_le5": 159,
+      "both_empty": 79,
+      "different_class": true
+    },
+    {
+      "a": 70,
+      "b": 99,
+      "partition_a": "development",
+      "partition_b": "development",
+      "median_border_rms": 0.10910894721746445,
+      "max_border_rms": 0.7867957949638367,
+      "n_border_le5": 605,
+      "unmasked_pixel_equal_pct": 87.68403634198279,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        0.13153570168650555,
+        0.31591331511684795,
+        0.6945594485270467,
+        1.1291395862857645
+      ],
+      "unmasked_views_rms_le5": 605,
+      "full_views_rms_le5": 84,
+      "both_empty": 2,
+      "different_class": true
+    },
+    {
+      "a": 54,
+      "b": 109,
+      "partition_a": "simple",
+      "partition_b": "validation",
+      "median_border_rms": 0.10910894721746445,
+      "max_border_rms": 1.679710865020752,
+      "n_border_le5": 605,
+      "unmasked_pixel_equal_pct": 85.64662871015982,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        0.110109290230143,
+        0.6207704693022744,
+        1.5552828484340442,
+        2.7829240099405954
+      ],
+      "unmasked_views_rms_le5": 605,
+      "full_views_rms_le5": 51,
+      "both_empty": 0,
+      "different_class": true
+    },
+    {
+      "a": 77,
+      "b": 130,
+      "partition_a": "development",
+      "partition_b": "development",
+      "median_border_rms": 0.10910894721746445,
+      "max_border_rms": 5.009514808654785,
+      "n_border_le5": 604,
+      "unmasked_pixel_equal_pct": 88.92227278683539,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        0.22417454643057155,
+        1.3070689783461136,
+        3.5378455096023833,
+        5.336350085655393
+      ],
+      "unmasked_views_rms_le5": 603,
+      "full_views_rms_le5": 175,
+      "both_empty": 0,
+      "different_class": true
+    },
+    {
+      "a": 82,
+      "b": 136,
+      "partition_a": "simple",
+      "partition_b": "development",
+      "median_border_rms": 0.10910894721746445,
+      "max_border_rms": 0.5773502588272095,
+      "n_border_le5": 605,
+      "unmasked_pixel_equal_pct": 88.98355169227058,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        0.03544442080420885,
+        0.34871833500623145,
+        0.7217855203556212,
+        1.0173179490853743
+      ],
+      "unmasked_views_rms_le5": 605,
+      "full_views_rms_le5": 131,
+      "both_empty": 1,
+      "different_class": true
+    },
+    {
+      "a": 71,
+      "b": 144,
+      "partition_a": "development",
+      "partition_b": "simple",
+      "median_border_rms": 0.10910894721746445,
+      "max_border_rms": 4.638092994689941,
+      "n_border_le5": 605,
+      "unmasked_pixel_equal_pct": 86.25121042471426,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        0.22666667317376615,
+        1.4976218678877546,
+        3.011112091155331,
+        4.849146169375712
+      ],
+      "unmasked_views_rms_le5": 605,
+      "full_views_rms_le5": 56,
+      "both_empty": 0,
+      "different_class": true
+    },
+    {
+      "a": 78,
+      "b": 124,
+      "partition_a": "development",
+      "partition_b": "development",
+      "median_border_rms": 0.15430335700511932,
+      "max_border_rms": 43.904388427734375,
+      "n_border_le5": 595,
+      "unmasked_pixel_equal_pct": 43.60303515802346,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        0.5206095037230425,
+        0.5864818864801825,
+        0.8635990653706429,
+        43.99608713126822
+      ],
+      "unmasked_views_rms_le5": 595,
+      "full_views_rms_le5": 79,
+      "both_empty": 0,
+      "different_class": true
+    },
+    {
+      "a": 118,
+      "b": 148,
+      "partition_a": "hard",
+      "partition_b": "hard",
+      "median_border_rms": 3.4016802310943604,
+      "max_border_rms": 9.390978813171387,
+      "n_border_le5": 456,
+      "unmasked_pixel_equal_pct": 0.14970743500772896,
+      "unmasked_rms_quantiles_0_50_95_100": [
+        11.245686466025136,
+        20.480044961783335,
+        26.954576221938286,
+        34.38682595949991
+      ],
+      "unmasked_views_rms_le5": 0,
+      "full_views_rms_le5": 0,
+      "both_empty": 0,
+      "different_class": true
+    }
+  ],
+  "near_image_summary": {
+    "frame": {
+      "pairs": 721,
+      "unique_test_rows": 718,
+      "same_coordinate": 721,
+      "same_class": 2,
+      "both_empty": 254,
+      "pair_frequencies": [
+        [
+          103,
+          83,
+          183
+        ],
+        [
+          33,
+          84,
+          159
+        ],
+        [
+          106,
+          53,
+          134
+        ],
+        [
+          136,
+          82,
+          131
+        ],
+        [
+          71,
+          144,
+          56
+        ],
+        [
+          109,
+          54,
+          51
+        ],
+        [
+          2,
+          113,
+          2
+        ],
+        [
+          93,
+          113,
+          2
+        ],
+        [
+          135,
+          113,
+          2
+        ],
+        [
+          139,
+          52,
+          1
+        ]
+      ]
+    },
+    "crop128": {
+      "pairs": 8,
+      "unique_test_rows": 7,
+      "same_coordinate": 6,
+      "same_class": 6,
+      "both_empty": 0,
+      "pair_frequencies": [
+        [
+          9,
+          24,
+          2
+        ],
+        [
+          10,
+          24,
+          2
+        ],
+        [
+          33,
+          84,
+          1
+        ],
+        [
+          99,
+          114,
+          1
+        ],
+        [
+          133,
+          144,
+          1
+        ],
+        [
+          20,
+          84,
+          1
+        ]
+      ]
+    }
+  },
+  "simple_flagged_scenes": [
+    53,
+    54,
+    82,
+    83,
+    84,
+    144
+  ],
+  "simple_fixed_40m_recount": {
+    "all": {
+      "n": 75625,
+      "latest": 70177,
+      "gate": 70763,
+      "rule": 70708,
+      "rescued": 679,
+      "harmed": 93,
+      "class_composition": {
+        "Hatchback": 5,
+        "Pickup": 5,
+        "Sportscar": 5,
+        "Sedan": 5,
+        "SUV": 5
+      },
+      "by_class": {
+        "Hatchback": {
+          "n": 15125,
+          "gate": 14131,
+          "latest": 13872,
+          "rule": 14160
+        },
+        "Pickup": {
+          "n": 15125,
+          "gate": 15060,
+          "latest": 15113,
+          "rule": 15050
+        },
+        "Sportscar": {
+          "n": 15125,
+          "gate": 14129,
+          "latest": 14032,
+          "rule": 14150
+        },
+        "Sedan": {
+          "n": 15125,
+          "gate": 13057,
+          "latest": 12926,
+          "rule": 12947
+        },
+        "SUV": {
+          "n": 15125,
+          "gate": 14386,
+          "latest": 14234,
+          "rule": 14401
+        }
+      }
+    },
+    "unflagged": {
+      "n": 57475,
+      "latest": 52704,
+      "gate": 53274,
+      "rule": 53207,
+      "rescued": 602,
+      "harmed": 32,
+      "class_composition": {
+        "Hatchback": 5,
+        "Pickup": 3,
+        "Sportscar": 2,
+        "Sedan": 5,
+        "SUV": 4
+      },
+      "by_class": {
+        "Hatchback": {
+          "n": 15125,
+          "gate": 14131,
+          "latest": 13872,
+          "rule": 14160
+        },
+        "Pickup": {
+          "n": 9075,
+          "gate": 9069,
+          "latest": 9073,
+          "rule": 9069
+        },
+        "Sportscar": {
+          "n": 6050,
+          "gate": 5549,
+          "latest": 5506,
+          "rule": 5549
+        },
+        "Sedan": {
+          "n": 15125,
+          "gate": 13057,
+          "latest": 12926,
+          "rule": 12947
+        },
+        "SUV": {
+          "n": 12100,
+          "gate": 11468,
+          "latest": 11327,
+          "rule": 11482
+        }
+      }
+    },
+    "flagged": {
+      "n": 18150,
+      "latest": 17473,
+      "gate": 17489,
+      "rule": 17501,
+      "rescued": 77,
+      "harmed": 61,
+      "class_composition": {
+        "Pickup": 2,
+        "Sportscar": 3,
+        "SUV": 1
+      },
+      "by_class": {
+        "Pickup": {
+          "n": 6050,
+          "gate": 5991,
+          "latest": 6040,
+          "rule": 5981
+        },
+        "Sportscar": {
+          "n": 9075,
+          "gate": 8580,
+          "latest": 8526,
+          "rule": 8601
+        },
+        "SUV": {
+          "n": 3025,
+          "gate": 2918,
+          "latest": 2907,
+          "rule": 2919
+        }
+      }
+    }
+  }
+}

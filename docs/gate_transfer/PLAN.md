@@ -1,0 +1,17 @@
+# Does the class-rule explanation transfer to a different classifier?
+
+Local exploratory plan, 2026-12-12. The earlier ResNet18 results on both historical test splits are known. This file fixes the new comparison before the ResNet50 experiment. It is not an external preregistration.
+
+## Population and fitting
+
+Use only the buffered X protocol, three folds for each of seeds 42, 43 and 44. Reuse the 82 training scenes and both groups of 25 old test scenes. Keep the 20 m minimum separation on X at every stage. Fit a five-way ResNet50 from ImageNet weights on precisely the permitted train_605 rows with the ResNet18 recipe (128 pixel crops, eight epochs, AdamW, batch 192, same data order and brightness/contrast draws). Do not fine-tune the image classifier on scene labels. Both classifiers use their own ImageNet initialization, so this is a change in the classifier pipeline, not an estimate of the effect of depth alone.
+
+Fit the same binary gate on the permitted training scene rows. Cross classifier score inputs and binary correctness targets from ResNet18 and ResNet50. Pair initial weights, sample order, random walks, memory updates, training features and minibatches. Require the 18/18 gate to reproduce its historical strict weights and all its active decisions. Evaluate all four gates with each classifier's probabilities. Mismatched supervision probes the training procedure and is not a proposed deployment. Finish all fits before scoring.
+
+## Evaluation
+
+On hard, compare the two matched systems on the exact archived 40 m ResNet18 control trajectories. A conflict means at least two distinct top-1 labels from visible views. The fixed rule rejects an incoming Pickup if an earlier non-Pickup is held. Repeated visits and missing evidence cannot override memory. Primary descriptive comparison is the change in gate/rule terminal agreement on each system's own conflicts versus the change restricted to starts where both systems conflict. Partition the gap exactly into a common-conflict change plus the two differences from each system's own conflict composition. Report intersection size, exclusive cohorts, all starts and per-seed estimates. A reduced common-set gap is a hypothesis, not a constraint on interpretation.
+
+For each test classifier hold its scores and paths fixed, swap only gate training scores or correctness targets and average the two replacement orders. Check whether changes in training supervision dominate score changes as in the historical comparison. Report accuracies against latest visible, max confidence, probability mean and Pickup, including paired rescues and harms. Also report agreement with the best single-class veto after inspecting test predictions as a descriptive upper bound. No test-selected class is a deployable result.
+
+Use simple as a sensitivity analysis. To check dependence on the original controller, also replay a deterministic four-move altitude sweep. At each XY visit the five available heights cyclically in ascending Z order, stopping before the first move that would exceed 40 m. The sweep is shared across classifiers and never changes X or Y. Neither track re-optimizes acquisition for the new classifier. Keep all 605 starts per scene including Unknown, and all three paired seeds in each of 10,000 resamples of entire background components. Report descriptive 95% percentile intervals, excluding undefined ratio draws if any. No novel-instance or blind-test claim.

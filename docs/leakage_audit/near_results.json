@@ -1,0 +1,551 @@
+{
+  "description": "All pairs between different groups, RGB RMS on [0,255], no alignment. frame includes empty boxes, crop128 skips them. Classifier split is original seed 42.",
+  "metrics": {
+    "frame development vs validation": {
+      "n_a": 54450,
+      "n_b": 6050,
+      "pairs": 329422500,
+      "screened_in": 752,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 3
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 1
+      },
+      "unique_a_le5": 3,
+      "closest_examples": [
+        [
+          4.3004796669919205,
+          "multiview_imgs/93/x_0.00_y_-50.00_z_-60.00_tar_SM_Sedan_01a_14_scene93.png",
+          "multiview_imgs/139/x_0.00_y_-50.00_z_-60.00_tar_SM_SUV_01a_17_scene139.png"
+        ],
+        [
+          4.312409183448945,
+          "multiview_imgs/135/x_0.00_y_-50.00_z_-60.00_tar_SM_SUV_01a_17_scene135.png",
+          "multiview_imgs/139/x_0.00_y_-50.00_z_-60.00_tar_SM_SUV_01a_17_scene139.png"
+        ],
+        [
+          4.3908283010094245,
+          "multiview_imgs/96/x_0.00_y_-50.00_z_-60.00_tar_SM_Sedan_01a_14_scene96.png",
+          "multiview_imgs/139/x_0.00_y_-50.00_z_-60.00_tar_SM_SUV_01a_17_scene139.png"
+        ]
+      ]
+    },
+    "frame development vs simple": {
+      "n_a": 54450,
+      "n_b": 15125,
+      "pairs": 823556250,
+      "screened_in": 6516,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 276,
+        "2": 324,
+        "5": 669
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 276,
+        "2": 323,
+        "5": 666
+      },
+      "unique_a_le5": 669,
+      "closest_examples": [
+        [
+          0.011048543456039806,
+          "multiview_imgs/33/x_-50.00_y_-50.00_z_-80.00_tar_SM_Pickup_5_scene33.png",
+          "multiview_imgs/84/x_-50.00_y_-50.00_z_-80.00_tar_SM_SportsCar_2_scene84.png"
+        ],
+        [
+          0.015625,
+          "multiview_imgs/33/x_-30.00_y_-40.00_z_-70.00_tar_SM_Pickup_5_scene33.png",
+          "multiview_imgs/84/x_-30.00_y_-40.00_z_-70.00_tar_SM_SportsCar_2_scene84.png"
+        ],
+        [
+          0.0188689801382675,
+          "multiview_imgs/33/x_-10.00_y_-40.00_z_-80.00_tar_SM_Pickup_5_scene33.png",
+          "multiview_imgs/84/x_-10.00_y_-40.00_z_-80.00_tar_SM_SportsCar_2_scene84.png"
+        ],
+        [
+          0.0188689801382675,
+          "multiview_imgs/33/x_-50.00_y_-40.00_z_-70.00_tar_SM_Pickup_5_scene33.png",
+          "multiview_imgs/84/x_-50.00_y_-40.00_z_-70.00_tar_SM_SportsCar_2_scene84.png"
+        ],
+        [
+          0.01900328062412295,
+          "multiview_imgs/106/x_-40.00_y_50.00_z_-90.00_tar_SM_Sedan_01a_14_scene106.png",
+          "multiview_imgs/53/x_-40.00_y_50.00_z_-90.00_tar_SM_Pickup_5_scene53.png"
+        ]
+      ]
+    },
+    "frame development vs hard": {
+      "n_a": 54450,
+      "n_b": 15125,
+      "pairs": 823556250,
+      "screened_in": 31,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "frame validation vs simple": {
+      "n_a": 6050,
+      "n_b": 15125,
+      "pairs": 91506250,
+      "screened_in": 1121,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 11,
+        "5": 52
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 11,
+        "5": 52
+      },
+      "unique_a_le5": 52,
+      "closest_examples": [
+        [
+          1.068693175115787,
+          "multiview_imgs/109/x_-50.00_y_-20.00_z_-70.00_tar_SM_Sedan_01a_14_scene109.png",
+          "multiview_imgs/54/x_-50.00_y_-20.00_z_-70.00_tar_SM_Pickup_5_scene54.png"
+        ],
+        [
+          1.2493060410923722,
+          "multiview_imgs/109/x_-40.00_y_-10.00_z_-60.00_tar_SM_Sedan_01a_14_scene109.png",
+          "multiview_imgs/54/x_-40.00_y_-10.00_z_-60.00_tar_SM_Pickup_5_scene54.png"
+        ],
+        [
+          1.3569595098337035,
+          "multiview_imgs/109/x_-50.00_y_-10.00_z_-70.00_tar_SM_Sedan_01a_14_scene109.png",
+          "multiview_imgs/54/x_-50.00_y_-10.00_z_-70.00_tar_SM_Pickup_5_scene54.png"
+        ],
+        [
+          1.398111941271342,
+          "multiview_imgs/109/x_-50.00_y_-10.00_z_-80.00_tar_SM_Sedan_01a_14_scene109.png",
+          "multiview_imgs/54/x_-50.00_y_-10.00_z_-80.00_tar_SM_Pickup_5_scene54.png"
+        ],
+        [
+          1.7587034778998658,
+          "multiview_imgs/109/x_-40.00_y_-10.00_z_-70.00_tar_SM_Sedan_01a_14_scene109.png",
+          "multiview_imgs/54/x_-40.00_y_-10.00_z_-70.00_tar_SM_Pickup_5_scene54.png"
+        ]
+      ]
+    },
+    "frame validation vs hard": {
+      "n_a": 6050,
+      "n_b": 15125,
+      "pairs": 91506250,
+      "screened_in": 2,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "frame simple vs hard": {
+      "n_a": 15125,
+      "n_b": 15125,
+      "pairs": 228765625,
+      "screened_in": 8,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 development vs validation": {
+      "n_a": 51325,
+      "n_b": 5765,
+      "pairs": 295888625,
+      "screened_in": 2030,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 6
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 6
+      },
+      "unique_a_le5": 6,
+      "closest_examples": [
+        [
+          2.0077973005261263,
+          "multiview_imgs/33/x_-50.00_y_-40.00_z_-100.00_tar_SM_Pickup_5_scene33.png",
+          "multiview_imgs/20/x_-30.00_y_-40.00_z_-90.00_tar_SM_Hatchback_11_scene20.png"
+        ],
+        [
+          4.808535044828492,
+          "multiview_imgs/36/x_0.00_y_10.00_z_-100.00_tar_SM_Pickup_5_scene36.png",
+          "multiview_imgs/50/x_0.00_y_10.00_z_-100.00_tar_SM_Pickup_5_scene50.png"
+        ],
+        [
+          4.875690639513502,
+          "multiview_imgs/38/x_-40.00_y_-50.00_z_-100.00_tar_SM_Pickup_5_scene38.png",
+          "multiview_imgs/50/x_-40.00_y_-50.00_z_-100.00_tar_SM_Pickup_5_scene50.png"
+        ],
+        [
+          4.8762789621725995,
+          "multiview_imgs/38/x_-50.00_y_-50.00_z_-100.00_tar_SM_Pickup_5_scene38.png",
+          "multiview_imgs/50/x_-50.00_y_-50.00_z_-100.00_tar_SM_Pickup_5_scene50.png"
+        ],
+        [
+          4.938132458833965,
+          "multiview_imgs/38/x_-50.00_y_-50.00_z_-80.00_tar_SM_Pickup_5_scene38.png",
+          "multiview_imgs/50/x_-50.00_y_-50.00_z_-80.00_tar_SM_Pickup_5_scene50.png"
+        ]
+      ]
+    },
+    "crop128 development vs simple": {
+      "n_a": 51325,
+      "n_b": 14067,
+      "pairs": 721988775,
+      "screened_in": 2396,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "5": 7
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "5": 7
+      },
+      "unique_a_le5": 7,
+      "closest_examples": [
+        [
+          1.606806708810729,
+          "multiview_imgs/10/x_50.00_y_50.00_z_-80.00_tar_SM_Hatchback_11_scene10.png",
+          "multiview_imgs/24/x_50.00_y_50.00_z_-80.00_tar_SM_Hatchback_11_scene24.png"
+        ],
+        [
+          3.7523809715604792,
+          "multiview_imgs/10/x_40.00_y_50.00_z_-80.00_tar_SM_Hatchback_11_scene10.png",
+          "multiview_imgs/24/x_40.00_y_50.00_z_-80.00_tar_SM_Hatchback_11_scene24.png"
+        ],
+        [
+          3.9972321152684307,
+          "multiview_imgs/09/x_-40.00_y_40.00_z_-70.00_tar_SM_Hatchback_11_scene9.png",
+          "multiview_imgs/24/x_-40.00_y_40.00_z_-70.00_tar_SM_Hatchback_11_scene24.png"
+        ],
+        [
+          4.845801396919339,
+          "multiview_imgs/133/x_-50.00_y_50.00_z_-100.00_tar_SM_SUV_01a_17_scene133.png",
+          "multiview_imgs/144/x_-50.00_y_50.00_z_-100.00_tar_SM_SUV_01a_17_scene144.png"
+        ],
+        [
+          4.957452434004452,
+          "multiview_imgs/99/x_-20.00_y_-50.00_z_-90.00_tar_SM_Sedan_01a_14_scene99.png",
+          "multiview_imgs/114/x_-20.00_y_-50.00_z_-90.00_tar_SM_Sedan_01a_14_scene114.png"
+        ]
+      ]
+    },
+    "crop128 development vs hard": {
+      "n_a": 51325,
+      "n_b": 14972,
+      "pairs": 768437900,
+      "screened_in": 154,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 development vs classifier_train": {
+      "n_a": 51325,
+      "n_b": 2420,
+      "pairs": 124206500,
+      "screened_in": 2916,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 development vs classifier_validation": {
+      "n_a": 51325,
+      "n_b": 605,
+      "pairs": 31051625,
+      "screened_in": 854,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 validation vs simple": {
+      "n_a": 5765,
+      "n_b": 14067,
+      "pairs": 81096255,
+      "screened_in": 334,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 1
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 1
+      },
+      "unique_a_le5": 1,
+      "closest_examples": [
+        [
+          3.9194360776349786,
+          "multiview_imgs/20/x_-30.00_y_-40.00_z_-90.00_tar_SM_Hatchback_11_scene20.png",
+          "multiview_imgs/84/x_0.00_y_-40.00_z_-100.00_tar_SM_SportsCar_2_scene84.png"
+        ]
+      ]
+    },
+    "crop128 validation vs hard": {
+      "n_a": 5765,
+      "n_b": 14972,
+      "pairs": 86313580,
+      "screened_in": 11,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 validation vs classifier_train": {
+      "n_a": 5765,
+      "n_b": 2420,
+      "pairs": 13951300,
+      "screened_in": 1453,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 validation vs classifier_validation": {
+      "n_a": 5765,
+      "n_b": 605,
+      "pairs": 3487825,
+      "screened_in": 364,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 simple vs hard": {
+      "n_a": 14067,
+      "n_b": 14972,
+      "pairs": 210611124,
+      "screened_in": 29,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 simple vs classifier_train": {
+      "n_a": 14067,
+      "n_b": 2420,
+      "pairs": 34042140,
+      "screened_in": 558,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 simple vs classifier_validation": {
+      "n_a": 14067,
+      "n_b": 605,
+      "pairs": 8510535,
+      "screened_in": 142,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 hard vs classifier_train": {
+      "n_a": 14972,
+      "n_b": 2420,
+      "pairs": 36232240,
+      "screened_in": 9,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 hard vs classifier_validation": {
+      "n_a": 14972,
+      "n_b": 605,
+      "pairs": 9058060,
+      "screened_in": 1,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    },
+    "crop128 classifier_train vs classifier_validation": {
+      "n_a": 2420,
+      "n_b": 605,
+      "pairs": 1464100,
+      "screened_in": 2892,
+      "pair_counts_rms_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "rows_b_at_most": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "5": 0
+      },
+      "unique_a_le5": 0,
+      "closest_examples": []
+    }
+  }
+}

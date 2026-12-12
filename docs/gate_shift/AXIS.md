@@ -1,0 +1,7 @@
+# Exploratory direction check
+
+Written after seeing all three X results, Y seed 42 and the first-conflict tables. Add Y seeds 43 and 44 using the same allowed scenes, three buffered bands and 40 m controller. Check the original Y seed 42 as a positive control. No new image assets or independent scenes are available.
+
+The post hoc observation is that at the first conflicting first visit with a new Pickup and an existing non-Pickup class, replacing has more correct immediate outcomes than keeping on X. Seed 42 along Y suggests the opposite. Estimate the signed difference (accept new minus keep old) divided by the count of these events, with each seed separate and pooled across seeds, including a paired background-group sensitivity analysis. This is a local decision utility, not episode accuracy. Report final rule versus latest on all starts separately.
+
+To check dependence on which actions the controller chooses, evaluate all ordered one-step altitude changes within every test scene, holding X and Y fixed. For each of 605 starts there are four possible destination altitudes, 10 to 40 m away. All are inside the same held band under either axis. Use identical physical pairs for the historical, strict X and strict Y classifiers. Report each classifier's incoming-Pickup subset and the common subset across X and Y. In the latter, the two classifiers can still predict different non-Pickup classes. This is a standardized diagnostic with repeated pairs, not an alternative deployed control policy. Do not select a method or threshold by these scores.

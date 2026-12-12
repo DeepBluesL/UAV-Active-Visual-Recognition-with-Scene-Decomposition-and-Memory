@@ -1,0 +1,44 @@
+{
+  "plan": "99ebedfa9d7f661e1f82cffbfc221d3d78013cb514f877e0a44d3b96e8ad1558",
+  "code": "1433b242e3ba01f8e1161944fc95558f5c69be59a19e9b7ac8fafe4d1ec0f0f4",
+  "source": "04c9a14ac10859f118ba7587ced33a6c650989cd37774ff5be3a3a7352596444",
+  "folds": {
+    "x0_42": {
+      "gain_sha256": "c45600b61470c5fe2a58ccdea4fb75adaa3844367cd787c25f591682eacda504",
+      "control_max_error": 0
+    },
+    "x1_42": {
+      "gain_sha256": "52093c752bf24dd3f3d835fdbd5464faf318aad2fa2121ff1b9bbca01a45c01d",
+      "control_max_error": 0
+    },
+    "x2_42": {
+      "gain_sha256": "20f298eaea360fb05da8f1cb5f0f21cf5c0bb5773494e2b76fd45ce564fce191",
+      "control_max_error": 0
+    },
+    "x0_43": {
+      "gain_sha256": "6f457633f4ead813564d63d9b7c75e2720ae8924a3e96353480879231ec8ccc9",
+      "control_max_error": 0
+    },
+    "x1_43": {
+      "gain_sha256": "ea52353c25201664c727b1be010f8e8c68976bb5e6f8038b1f594870cba4a424",
+      "control_max_error": 0
+    },
+    "x2_43": {
+      "gain_sha256": "b9dd0aad9270bed2a180c2ff39359d918570589526f5d39d6a1e9bee83b4533a",
+      "control_max_error": 0
+    },
+    "x0_44": {
+      "gain_sha256": "9e58a20fb3e9df5e5974b675fdca5c27e456f52b96014dbab405d0c373f33eef",
+      "control_max_error": 0
+    },
+    "x1_44": {
+      "gain_sha256": "142b369066b30a65c16c066b0fc2cc730041576c4bd443ef3d6a1467ddc5cdde",
+      "control_max_error": 0
+    },
+    "x2_44": {
+      "gain_sha256": "316ea075d8d30effd4a7a460acf39128e1121e13f619e948941082519a3e16a7",
+      "control_max_error": 0
+    }
+  },
+  "sha256": "87c94fb91be9ed40c36cd4b1f8cc6cc6ba9b29020494cd1edc8c2126de81197c"
+}

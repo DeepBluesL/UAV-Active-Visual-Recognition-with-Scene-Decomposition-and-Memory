@@ -2,6 +2,12 @@
 
 **English | [简体中文](README.zh-CN.md)**
 
+The [three-seed classifier transfer study](docs/gate_transfer/README.zh-CN.md) compares ResNet18 and ResNet50 on identical views. On hard, the difference in gate agreement with the Pickup rule drops from 10.32 to 3.84 percentage points when both classifiers must encounter a conflict at the same start. The study also checks two controllers, matched move counts and recognition accuracy.
+
+The [gate agreement ablations](docs/gate_shift/README.zh-CN.md) swap the gate, classifier and path on paired starts and intervene on the gate's training targets. Agreement with a fixed class rule drops by 25.72 percentage points on the respective conflict sets and by 10.02 points on starts with conflicts under all four input combinations. The report includes controls, negative results and a NumPy recount.
+
+The [leakage audit](docs/leakage_audit/README.zh-CN.md) led to a [buffered spatial reevaluation](docs/strict_views/README.zh-CN.md) with 82 training scenes and all 50 historical test scenes. It refits the classifier, controller and binary gate. On hard, the gate gained 0.71 percentage points over the latest visible view on identical paths. The background-group interval includes zero. Both test sets had been inspected previously. Run `python -m strict_views.recount` to check the archived results with NumPy.
+
 Where should a UAV move, how far should it travel, and when should it stop observing an occluded target? This project builds a discrete active viewing environment from UEVAVD multiview images and combines **SAM scene decomposition, GRU memory, and deep reinforcement learning** to balance vehicle recognition against movement cost.
 
 This independent research implementation follows the [UEVAVD paper, arXiv v1](https://arxiv.org/abs/2411.04348v1). It includes four learned policies, three reference policies, and a complete workflow for training, evaluation, and trajectory verification across five random seeds. **This is not the authors' official code and does not claim to reproduce the paper's results exactly.**

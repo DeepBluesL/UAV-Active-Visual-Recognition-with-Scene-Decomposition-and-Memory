@@ -1,0 +1,138 @@
+{
+  "code": "e23010e1008a730b8ab70215986e0795c37e23f6c01122ae47162783bac88dbc",
+  "files": {
+    "recipe": "151b63bbe6f73380af31166dd0fb3a8a0a6f1dacb2cb63c544f0cceacce4dab4",
+    "ordered": "f9099bf60cacdc4e1e46e76cb76db7937b4509982d0dc99b1c64d42f33ca2fd2"
+  },
+  "folds": {
+    "x0_42": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11",
+        "recipe",
+        "ordered"
+      ],
+      "rows": 41984,
+      "different_targets": 4095
+    },
+    "x1_42": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11",
+        "recipe",
+        "ordered"
+      ],
+      "rows": 41984,
+      "different_targets": 8549
+    },
+    "x2_42": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11",
+        "recipe",
+        "ordered"
+      ],
+      "rows": 41984,
+      "different_targets": 8933
+    },
+    "x0_43": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "rows": 41984,
+      "different_targets": 6853
+    },
+    "x1_43": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "rows": 41984,
+      "different_targets": 5797
+    },
+    "x2_43": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "rows": 41984,
+      "different_targets": 9551
+    },
+    "x0_44": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "rows": 41984,
+      "different_targets": 6846
+    },
+    "x1_44": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "rows": 41984,
+      "different_targets": 6479
+    },
+    "x2_44": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "rows": 41984,
+      "different_targets": 6564
+    },
+    "y0_42": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "rows": 41984,
+      "different_targets": 4841
+    },
+    "y1_42": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "rows": 41984,
+      "different_targets": 4457
+    },
+    "y2_42": {
+      "keys": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "rows": 41984,
+      "different_targets": 5752
+    }
+  },
+  "legacy_train_sha": "32852e4bee75dc35023a20c2709676bbfedd30bdf0b739d416268edfcfb84414",
+  "plan": "a408aa8f8ffe3b3fb790456a6b9f0bab74e931f95d7735c5c302650d44469e01",
+  "sha256": "903e1feb089dcafe89f007deb4d01632a1125ee6b2c58baf9b0f36afcb777741"
+}

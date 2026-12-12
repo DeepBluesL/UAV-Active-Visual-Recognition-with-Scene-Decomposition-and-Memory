@@ -5,3 +5,15 @@
 # Keep published source-manifest and exported-curve checksums byte-exact.
 third_party/** -text
 docs/results/curves.json -text
+# Audit records include digests of other records' exact serialized bytes.
+docs/readout_audit/*.json -text whitespace=cr-at-eol
+docs/readout_audit/*.gz binary
+docs/strict_views/*.json -text
+docs/strict_views/*.npz binary
+docs/gate_shift/*.json -text
+docs/gate_shift/*.npz binary
+docs/gate_shift/*.zip binary
+docs/leakage_audit/*.json -text whitespace=cr-at-eol
+docs/leakage_audit/*.zip binary
+docs/gate_transfer/*.json -text
+docs/gate_transfer/*.npz binary
