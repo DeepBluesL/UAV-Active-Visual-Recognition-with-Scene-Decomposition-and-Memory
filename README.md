@@ -2,15 +2,42 @@
 
 **English | [简体中文](README.zh-CN.md)**
 
-The [three-seed classifier transfer study](docs/gate_transfer/README.zh-CN.md) compares ResNet18 and ResNet50 on identical views. On hard, the difference in gate agreement with the Pickup rule drops from 10.32 to 3.84 percentage points when both classifiers must encounter a conflict at the same start. The study also checks two controllers, matched move counts and recognition accuracy.
-
-The [gate agreement ablations](docs/gate_shift/README.zh-CN.md) swap the gate, classifier and path on paired starts and intervene on the gate's training targets. Agreement with a fixed class rule drops by 25.72 percentage points on the respective conflict sets and by 10.02 points on starts with conflicts under all four input combinations. The report includes controls, negative results and a NumPy recount.
-
-The [leakage audit](docs/leakage_audit/README.zh-CN.md) led to a [buffered spatial reevaluation](docs/strict_views/README.zh-CN.md) with 82 training scenes and all 50 historical test scenes. It refits the classifier, controller and binary gate. On hard, the gate gained 0.71 percentage points over the latest visible view on identical paths. The background-group interval includes zero. Both test sets had been inspected previously. Run `python -m strict_views.recount` to check the archived results with NumPy.
-
 Where should a UAV move, how far should it travel, and when should it stop observing an occluded target? This project builds a discrete active viewing environment from UEVAVD multiview images and combines **SAM scene decomposition, GRU memory, and deep reinforcement learning** to balance vehicle recognition against movement cost.
 
 This independent research implementation follows the [UEVAVD paper, arXiv v1](https://arxiv.org/abs/2411.04348v1). It includes four learned policies, three reference policies, and a complete workflow for training, evaluation, and trajectory verification across five random seeds. **This is not the authors' official code and does not claim to reproduce the paper's results exactly.**
+
+## Can a simple rule explain the gate?
+
+When two views disagree, the learned gate decides whether to keep the previous prediction or accept the new one. The Pickup rule rejects a new Pickup prediction whenever the stored prediction is a different class.
+
+We replayed identical trajectories from the ResNet18 controller on the hard split using three seeds (42–44) and a 40 m budget. **Changing the classifier changes which trajectories contain conflicting predictions.** Requiring both classifiers to encounter a conflict at the same start reduced the agreement gap from **10.32 to 3.84 percentage points**.
+
+| Hard split, buffered X | ResNet18 | ResNet50 |
+|---|---:|---:|
+| Gate–rule agreement on each classifier's own conflicts | 72.19% | 82.51% |
+| Gate–rule agreement on 6,072 shared conflicts | 79.33% | 83.17% |
+| Pickup rule accuracy across all 45,375 runs | 76.17% | 81.14% |
+| Gate accuracy across all 45,375 runs | 77.70% | 82.48% |
+
+Agreement measures whether the two decisions match, even when both are wrong. Accuracy measures whether the final prediction is correct. Both test splits had been examined previously, so these results are exploratory.
+
+### Research reports
+
+- [Classifier transfer](docs/gate_transfer/README.zh-CN.md) compares training targets, two controllers and trajectories truncated to equal move counts.
+- [Gate ablations](docs/gate_shift/README.zh-CN.md) investigate why agreement fell from 97.90% in the historical experiment to 72.19% under the stricter split.
+- The [leakage audit](docs/leakage_audit/README.zh-CN.md) motivated a [buffered spatial split](docs/strict_views/README.zh-CN.md) with 82 training scenes, 50 historical test scenes and at least 20 m of separation along X.
+
+### Recompute the transfer results
+
+Run these commands from the repository root with Python 3.11 or later and NumPy. The archived predictions and trajectories are included. No GPU, dataset download or model weights are needed.
+
+```bash
+python -m strict_views.transfer_report
+python -m strict_views.path_report
+python -m strict_views.verify_transfer
+```
+
+On PowerShell, `./run_gate_transfer.ps1` runs all three checks.
 
 ## Features
 
