@@ -1,0 +1,18 @@
+{
+  "sha256": "ed363348b8053cf53dcc77acafebcd14ad29692ebe1cfd3466e0d03f89d893ce",
+  "code": "ac205b56ff22d3672f2757518f82daf4b1c3d46b4d7b7611ecd41d048baacfb9",
+  "source": "d73acb3d7a9aa88b8ca47d4065ea775378e1097fc392df6d819b500233d960f2",
+  "training": "f1513485343686a365fba6b0b7880f94f128f8c729bc35fa06ca7259373b0013",
+  "plan": "7a025a53e1fce51223e955900cd7e68116314b61e1a881fa3ae40f15fd4253c2",
+  "policies": [
+    "active18",
+    "active50",
+    "vertical"
+  ],
+  "readout": [
+    "original",
+    "joint",
+    "sort"
+  ],
+  "diagonal_verified": true
+}

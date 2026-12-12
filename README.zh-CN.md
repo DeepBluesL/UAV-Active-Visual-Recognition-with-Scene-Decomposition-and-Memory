@@ -2,6 +2,8 @@
 
 **[English](README.md) | 简体中文**
 
+**[When the Conflicts Change · 主动视觉证据选择的配对实验](docs/conflict_pairs/README.zh-CN.md)**　在 ResNet18 选路的 hard 子集，两套分类器共同发生冲突的 6,072 条记录中，只有 36.00% 在同一步遇到相同的有序类别对。将 ResNet18 门控迁移至 ResNet50 时，分开排序概率使准确率提高 1.66 个百分点。移除 Hatchback 后只剩 0.24 个百分点，区间跨零。运行 `./run_conflict_pairs.ps1` 可复算首次冲突、监督替换和跨种子迁移结果。
+
 **[门控的类别规则能否跨分类器迁移？](docs/gate_transfer/README.zh-CN.md)**　三种子严格 X 实验中，ResNet18 与 ResNet50 在 hard 上的门控与 Pickup 规则一致率相差 10.32 个百分点。只比较同一路径上两者都发生冲突的起点，差距缩至 3.84 个百分点。报告包含双控制器、等步数对照和识别准确率。
 
 **[门控与 Pickup 规则为何从 97.90% 降至 72.19%](docs/gate_shift/README.zh-CN.md)**　交叉替换分类器、门控和路径，并单独改变训练分数与正确性监督。保持四种输入组合都出现冲突的起点不变，配对降幅缩至 10.02 个百分点。报告包含规则族上限、追加 Y 轴复查及论文选题。

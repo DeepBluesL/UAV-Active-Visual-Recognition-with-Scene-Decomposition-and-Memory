@@ -17,3 +17,5 @@ docs/leakage_audit/*.json -text whitespace=cr-at-eol
 docs/leakage_audit/*.zip binary
 docs/gate_transfer/*.json -text
 docs/gate_transfer/*.npz binary
+docs/conflict_pairs/*.json -text
+docs/conflict_pairs/*.npz binary

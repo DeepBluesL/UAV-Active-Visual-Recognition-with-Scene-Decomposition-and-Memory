@@ -1,0 +1,30 @@
+{
+  "sha256": "d73acb3d7a9aa88b8ca47d4065ea775378e1097fc392df6d819b500233d960f2",
+  "script": "5de917da18ec9589685335f2231b08b463e2e138897a620be5658715223375bf",
+  "training": "f1513485343686a365fba6b0b7880f94f128f8c729bc35fa06ca7259373b0013",
+  "policy_order": [
+    "active18",
+    "active50",
+    "vertical"
+  ],
+  "reference": {
+    "decisions.npz": "04c9a14ac10859f118ba7587ced33a6c650989cd37774ff5be3a3a7352596444",
+    "paths.npz": "87c94fb91be9ed40c36cd4b1f8cc6cc6ba9b29020494cd1edc8c2126de81197c"
+  },
+  "batch_discrepancies": [
+    {
+      "run": "x0_44",
+      "policy": 2,
+      "test": 0,
+      "gate": 7,
+      "start": 87231,
+      "step": 1,
+      "margins": [
+        -1.4901161193847656e-06,
+        1.3709068298339844e-06
+      ]
+    }
+  ],
+  "original_decisions_equal": true,
+  "canonical_inputs_invariant": true
+}

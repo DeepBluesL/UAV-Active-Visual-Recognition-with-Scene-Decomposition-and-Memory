@@ -21,6 +21,12 @@ We replayed identical trajectories from the ResNet18 controller on the hard spli
 
 Agreement measures whether the two decisions match, even when both are wrong. Accuracy measures whether the final prediction is correct. Both test splits had been examined previously, so these results are exploratory.
 
+### When the Conflicts Change
+
+The [paired evidence study](docs/conflict_pairs/README.zh-CN.md) follows the first conflicting prediction on each shared path. Of 6,072 hard runs where both classifiers encountered a conflict, only 2,186 (36.00%) had the same ordered labels at the same step. On those events, the matched gates chose different actions 11.71% of the time.
+
+When transferring a gate trained with ResNet18 to ResNet50 on ResNet18 trajectories, sorting each probability vector improved accuracy by 1.66 percentage points across nine seed pairs. Excluding Hatchback reduced the gain to 0.24 points, with a background-group interval spanning zero. Run `./run_conflict_pairs.ps1` to recount the study from the included records.
+
 ### Research reports
 
 - [Classifier transfer](docs/gate_transfer/README.zh-CN.md) compares training targets, two controllers and trajectories truncated to equal move counts.

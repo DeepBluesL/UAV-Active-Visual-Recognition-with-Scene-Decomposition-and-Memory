@@ -13,6 +13,8 @@
 !docs/gate_shift/targets.npz
 !docs/gate_transfer/decisions.npz
 !docs/gate_transfer/paths.npz
+!docs/conflict_pairs/actions.npz
+!docs/conflict_pairs/cross.npz
 *.npy
 *.part
 
