@@ -2,6 +2,8 @@
 
 **[English](README.md) | 简体中文**
 
+**[RQ4 · 视觉证据的可靠性如何影响门控的边际价值？](docs/rq4/README.zh-CN.md)**　在 hard 排除真实 Hatchback 后，固定轨迹、预测和模型，只降低核验图的清晰度。128 降至 16 像素时，单独核验损失 4.99 个百分点，组合损失 1.03 个百分点，九对种子方向一致。32 像素时组合同时超过两个分支，8 像素时与门控相差仅 0.01 个百分点。运行 `./run_rq4.ps1` 可复算分辨率、分数缩放和等面积遮挡实验。
+
 **[去掉 Hatchback 后的三种子门控消融](docs/reliable_gate/README.zh-CN.md)**　排序门控比直接迁移净增 2,259 次正确判断，其中 2,003 次来自 Hatchback。在 hard 其余四类上，排序门控从 ResNet18 迁移到 ResNet50 准确率为 81.35%，加裁剪图核验后升至 82.65%，九种种子配对全部提升。单用裁剪图核验就达到 82.66%。复用已有原图和 SAM 特征的组合为 81.71%，进一步去掉下游训练中的 Hatchback 后，增益区间跨零。运行 `./run_reliable_gate.ps1` 可复算。
 
 **[When the Conflicts Change · 主动视觉证据选择的配对实验](docs/conflict_pairs/README.zh-CN.md)**　在 ResNet18 选路的 hard 子集，两套分类器共同发生冲突的 6,072 条记录中，只有 36.00% 在同一步遇到相同的有序类别对。将 ResNet18 门控迁移至 ResNet50 时，分开排序概率使准确率提高 1.66 个百分点。移除 Hatchback 后只剩 0.24 个百分点，区间跨零。运行 `./run_conflict_pairs.ps1` 可复算首次冲突、监督替换和跨种子迁移结果。

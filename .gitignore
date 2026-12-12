@@ -17,6 +17,7 @@
 !docs/conflict_pairs/cross.npz
 !docs/reliable_gate/actions.npz
 !docs/reliable_gate/cached.npz
+!docs/rq4/evidence.npz
 *.npy
 *.part
 

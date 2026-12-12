@@ -1,0 +1,5 @@
+# Follow-up after observing the resolution study
+
+The primary resolution study had a positive 16 minus 128 change in the gate increment over the verifier. To test whether losing equal amounts of image area has the same effect, add two deterministic verifier-only masks on the original normalized crop. Set the central 64 × 64 region to zero or set four corner 32 × 32 regions to zero. Each block removes 4,096 out of 16,384 pixels. The color is the encoder's per-channel training mean. Do not use the object mask, target labels or test scores to move the blocks.
+
+Keep the fitted heads, paths, score scale fitting, exact three controls and assignment as before. Compare the gate increment for center minus corners on hard excluding true Hatchback, then check downstream-training exclusion, reverse transfer and alternative paths. This is an exploratory spatial intervention, not a substitute for naturally occurring occlusion. Keep the original resolution data unchanged and check its archived scores against this extended run.

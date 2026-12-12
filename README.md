@@ -29,6 +29,8 @@ When transferring a gate trained with ResNet18 to ResNet50 on ResNet18 trajector
 
 The [Hatchback exclusion study](docs/reliable_gate/README.zh-CN.md) traces 2,003 of the 2,259 net gains to Hatchback. On the other four classes, adding a crop verifier to the sorted gate raised hard accuracy from 81.35% to 82.65% across all nine seed pairs. The verifier alone reached 82.66%. Reusing existing raw and SAM features instead raised accuracy to 81.71%, but the gain was uncertain when we also excluded Hatchback from downstream training. Run `./run_reliable_gate.ps1` to recount both comparisons.
 
+The [RQ4 experiment](docs/rq4/README.zh-CN.md) changes only the detail available to the crop verifier. Reducing the crop from 128 to 16 pixels cost the verifier 4.99 percentage points on the same four classes. Fusion lost 1.03 points. At 32 pixels, fusion beat the verifier by 1.42 points and the sorted gate by 0.73 points. At 8 pixels, it matched the gate within 0.01 points. Run `./run_rq4.ps1` to verify the paired results and equal-area occlusion controls.
+
 ### Research reports
 
 - [Classifier transfer](docs/gate_transfer/README.zh-CN.md) compares training targets, two controllers and trajectories truncated to equal move counts.

@@ -1,0 +1,3 @@
+# Exploratory mechanism check
+
+After observing the primary 16 vs 128 contrast and the scale-only sensitivity, cross the verifier's preference direction and absolute margin on each reachable directed pair. Compare the 128 and 16 conditions with both synthetic combinations. For each combination use its own sign-only verifier as the comparator. Average the two orders of changing sign and magnitude to split the change in F minus V. This is a numerical decomposition of the chosen fusion rule, not causal identification of latent reliability. Recompute the fixed first-conflict result and the endpoint separately. Check whether the combined method is also better than the gate alone. Do not set a weight or choose a resolution on these results.
