@@ -7,6 +7,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from map_baseline.features import PREPROCESS
+
 from . import control as c
 
 
@@ -19,7 +21,13 @@ class ControlTests(unittest.TestCase):
         self.assertEqual(c._scene_paths(raw, 7)[0], base / "cache/raw/scenes/007.npz")
         self.assertEqual(base / "cache/control_cache_manifest.json",
                          (base / "cache" / "control_cache_manifest.json"))
-        source = json.loads((root / "output/map/cache/scenes/001.json").read_text(encoding="utf-8"))["signature"]
+        # Match the feature cache schema without requiring a generated scene.
+        source = {
+            "source": {"fingerprint": "test-scene", "annotated_image_count": 605},
+            "pretrained_sha256": "a" * 64,
+            "classifier_sha256": "b" * 64,
+            "preprocess": dict(PREPROCESS),
+        }
         changed = c._control_signature(source, "CUDA bfloat16 autocast")
         differences = []
 
