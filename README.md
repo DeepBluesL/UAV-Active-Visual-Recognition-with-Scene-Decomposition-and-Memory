@@ -6,6 +6,16 @@ Where should a UAV move, how far should it travel, and when should it stop obser
 
 This independent research implementation follows the [UEVAVD paper, arXiv v1](https://arxiv.org/abs/2411.04348v1). It includes four learned policies, three reference policies, and a complete workflow for training, evaluation, and trajectory verification across five random seeds. **This is not the authors' official code and does not claim to reproduce the paper's results exactly.**
 
+## Four backbones and a change in the decision rule
+
+**[English research report (PDF)](docs/backbone_study/UEVAVD_Report.pdf) · [Read online](docs/backbone_study/REPORT.md) · [Results and reproduction](docs/backbone_study/README.md) · [Offline comparison tool](docs/backbone_study/explorer.html)**
+
+We crossed ResNet50 V2, ConvNeXt-Tiny, Swin-T and DINOv2 ViT-S/14 on the same buffered-X trajectories. The primary test kept the historical labels and source gate fixed. Under two verifier masks, ConvNeXt-Tiny gained **0.17 percentage points** over ResNet50 V2, with a paired 95% interval of **[−0.05, +0.45]**. This falls short of the planned stability criterion.
+
+On clean crops the historical classifier proposed the truth on just 83.75% of paths. Allowing all five labels while keeping the same ConvNeXt scores raised accuracy from 83.13% to 91.30%. A Swin-T upstream and a ConvNeXt verifier reached 95.17% by combining five-way scores. At 16-pixel detail on both inputs, training the verifier head across resolutions improved that combination from 51.06% to 78.99%. These are exploratory results on 20 hard scenes excluding true Hatchback, with fixed paths and three seeds. The report includes the failed DINOv2 recipe, optimization controls, the original reproduction and the data audit.
+
+Run `./run_backbone_study.ps1` with Python 3.11+ and NumPy to recount the published results without images or GPU weights.
+
 ## Can a simple rule explain the gate?
 
 When two views disagree, the learned gate decides whether to keep the previous prediction or accept the new one. The Pickup rule rejects a new Pickup prediction whenever the stored prediction is a different class.

@@ -1,0 +1,1313 @@
+{
+  "origin": {
+    "inputs": {
+      "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+      "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+      "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+      "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+      "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+      "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+      "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+      "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+      "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+    },
+    "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+    "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+  },
+  "environment": {
+    "torch": "2.8.0+cu129",
+    "torchvision": "0.23.0+cu129",
+    "timm": "1.0.19",
+    "numpy": "2.1.2",
+    "device": "NVIDIA GeForce RTX 5090 D"
+  },
+  "split_lr": {
+    "r50v2_x0_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "58c4239d822ed1850db06c0c4f26d0d43b7f0b96c7af2d87be274ef7b1caad81",
+      "loss": [
+        1.299961973248106,
+        0.7131892163825757,
+        0.38943585020123106,
+        0.25723555131392045,
+        0.2137677556818182,
+        0.19735919374408145,
+        0.18748501864346592,
+        0.18761104699337122
+      ]
+    },
+    "r50v2_x1_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "e5d86a6ad1bff239629c27127c86b98aecede9aa650f5a6038a1c42dd1119e48",
+      "loss": [
+        1.3906885653409091,
+        0.8742550603693182,
+        0.5299560102982954,
+        0.3651193181818182,
+        0.2829161487926136,
+        0.24390134499289773,
+        0.2361821954900568,
+        0.22783671431107955
+      ]
+    },
+    "r50v2_x2_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "de786977161bcaa0c37df55ffffc4219c1d9dafa152d2b4d8f36da12c3111e10",
+      "loss": [
+        1.2757362266639611,
+        0.6660101080560065,
+        0.3632530945616883,
+        0.26285725383015424,
+        0.2219924887124594,
+        0.20558787160105518,
+        0.20145132089590098,
+        0.20009600750811687
+      ]
+    },
+    "r50v2_x0_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "53040c661e70688832e4eba460e1ff24f3bf951b5735168a6a9d275b9e1cf93e",
+      "loss": [
+        1.3261618134469697,
+        0.7240987511837121,
+        0.39436382871685605,
+        0.26835606430516096,
+        0.21347462047230115,
+        0.20173619125828599,
+        0.18842912153764205,
+        0.19357153690222537
+      ]
+    },
+    "r50v2_x1_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "de5490b6d28eab65d623fca66a770d27ffa6d06c9a0878c297e42bba0cc9f773",
+      "loss": [
+        1.406023259943182,
+        0.8823386008522728,
+        0.5382670454545454,
+        0.3681851251775568,
+        0.2820712446732955,
+        0.2508111905184659,
+        0.23832326438210227,
+        0.23370168235085229
+      ]
+    },
+    "r50v2_x2_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "4b1877a5ac3fc3f1964b479af52f465f8c5b6ff5574bf478c6f1ed41f0184fa8",
+      "loss": [
+        1.2964602780032468,
+        0.6558518288352273,
+        0.36802071707589284,
+        0.26084280831473217,
+        0.22153894201501623,
+        0.20613333565848213,
+        0.20132309950791397,
+        0.19917182426948052
+      ]
+    },
+    "r50v2_x0_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "f467d01fcf1c46af9d162e681f5760937959d582823930870b71e33eb1bad77f",
+      "loss": [
+        1.3313800603693182,
+        0.7363977420691288,
+        0.40743937174479167,
+        0.2722925174597538,
+        0.2208608916311553,
+        0.20219027432528408,
+        0.19693758877840908,
+        0.1934555146188447
+      ]
+    },
+    "r50v2_x1_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "fa603770e9c3152d8d250b6f6439a2e2812cbb4f1761224e8c5980c15e1e3fda",
+      "loss": [
+        1.4159098899147726,
+        0.9125838068181819,
+        0.5611403586647727,
+        0.37943625710227274,
+        0.29356594016335225,
+        0.2534378329190341,
+        0.23801877663352272,
+        0.2378812810724432
+      ]
+    },
+    "r50v2_x2_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "40b07b7fcb7f3a4b564c725009a88827799fb1822e564b28b743d12975d09dd9",
+      "loss": [
+        1.3065348518668831,
+        0.6724783127029221,
+        0.3641342202719156,
+        0.25783179345068996,
+        0.2225090522270698,
+        0.20803195705661526,
+        0.20309297635957793,
+        0.20110676554890422
+      ]
+    },
+    "convnext_x0_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "8729b7ccfda4b39391d6fdcd2ca985fcf5df954578eebd329b4068115a8896cb",
+      "loss": [
+        1.220453213778409,
+        0.48378462357954544,
+        0.2412799072265625,
+        0.18393717447916666,
+        0.17109349106297347,
+        0.16821342699455494,
+        0.16667016231652462,
+        0.167700546727036
+      ]
+    },
+    "convnext_x1_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "9ff2cb69d18831225b979751062c03c8ce7e897826bce1d4796cee30bbb4cd2c",
+      "loss": [
+        1.3123528941761364,
+        0.5762043235085227,
+        0.29741488370028407,
+        0.20660398171164773,
+        0.18039982466264204,
+        0.17297248979048296,
+        0.17161452414772727,
+        0.17066014515269887
+      ]
+    },
+    "convnext_x2_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "c8ddb749c537e11a79b7f72f1fdc298dbcfee1b20188e6c3b0fab072d9a119e6",
+      "loss": [
+        1.1415844409496754,
+        0.4058913669338474,
+        0.22235609971083603,
+        0.17913117644074675,
+        0.1723452560622971,
+        0.16984016715706168,
+        0.16876964222301136,
+        0.16825252384334416
+      ]
+    },
+    "convnext_x0_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "f2675f9b479296fea1b181b9984ef384b6a5c82c387e263efac5a39c9535851e",
+      "loss": [
+        1.2736063269412878,
+        0.5454747055516098,
+        0.26532126686789775,
+        0.1899383359966856,
+        0.17281028053977274,
+        0.16934581409801136,
+        0.1685684296579072,
+        0.16722147623697917
+      ]
+    },
+    "convnext_x1_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "a128c60228ce491adbb45ebd7a92fd433cb9a0f41dcbf3eddcbbd05c38dc9891",
+      "loss": [
+        1.3499898792613636,
+        0.6343397105823864,
+        0.3104187899502841,
+        0.20722647372159092,
+        0.1792234552556818,
+        0.17495222611860795,
+        0.17113219105113636,
+        0.17062353515625
+      ]
+    },
+    "convnext_x2_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "c9b2ba91a70c11591f1c2f53b9a49d268e690777081855670c7c53d609986cca",
+      "loss": [
+        1.2291760095373376,
+        0.4482477678571429,
+        0.22264453442065746,
+        0.17907957399046268,
+        0.17069821048092532,
+        0.16814370687905844,
+        0.1678484076958198,
+        0.16652063146814122
+      ]
+    },
+    "convnext_x0_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "3578e4e37151d1fe3f4b7e22dc948eb08ca87e20a483267ee6bdda5f37031269",
+      "loss": [
+        1.1343163322679923,
+        0.4557775508996212,
+        0.23214479388612688,
+        0.17814712062026516,
+        0.16884447502367425,
+        0.1661349209872159,
+        0.1645336174242424,
+        0.16424020478219697
+      ]
+    },
+    "convnext_x1_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "88c4e388d76ef7b87efe511680bb4c28248a05eb87ea42debbdfb47e2ab5294e",
+      "loss": [
+        1.2181840376420454,
+        0.5498462801846591,
+        0.2782254083806818,
+        0.19743055308948865,
+        0.17797266734730113,
+        0.17215308726917614,
+        0.17039719460227273,
+        0.16908015580610797
+      ]
+    },
+    "convnext_x2_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "c1144ec33bbd4070686d06a5b974680895b1592cb00163099a7bca41c4ad950d",
+      "loss": [
+        1.0625415990259741,
+        0.38050740031452923,
+        0.20943964970576298,
+        0.1779608392096185,
+        0.17138227982954546,
+        0.16970566786728897,
+        0.1673011522169237,
+        0.16509705382508116
+      ]
+    },
+    "swin_x0_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "de3e4489ffd3c34f779af07ef0ce01787478cb4181edc537c2d9b901ab9d619a",
+      "loss": [
+        1.1952553858901516,
+        0.43514089873342804,
+        0.21022575609611743,
+        0.18731178977272728,
+        0.18559070933948862,
+        0.1818094149502841,
+        0.17958449854995265,
+        0.1767953213778409
+      ]
+    },
+    "swin_x1_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "0eaab7de798d12446e3003a4df6ec27dea5e4b061ece5cafd77b70e0cd1a3e60",
+      "loss": [
+        1.2448318536931817,
+        0.4764940518465909,
+        0.235120849609375,
+        0.19592298473011363,
+        0.18922986949573864,
+        0.18605842729048294,
+        0.1845998868075284,
+        0.1843133877840909
+      ]
+    },
+    "swin_x2_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "c0567ffa9e287e9282094a94181ed38a90bb5d1c7db3a0c0c23a2a60fb8f2126",
+      "loss": [
+        1.1372892146915585,
+        0.37506867644074676,
+        0.20774453695718345,
+        0.1883344536323052,
+        0.18438332297585228,
+        0.17863232104809254,
+        0.1773300369064529,
+        0.17553010222199675
+      ]
+    },
+    "swin_x0_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "c1506dc5432b9e32d97efe260484fdb2313b3d59ce3bd7a03c222a00969fe83c",
+      "loss": [
+        1.1703873697916667,
+        0.4037757087476326,
+        0.21081435694839015,
+        0.19472741329308713,
+        0.18832682291666666,
+        0.18376518480705492,
+        0.18309705329663825,
+        0.18064014781605114
+      ]
+    },
+    "swin_x1_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "4d2d6d4012ebfd76c1fd7d47858553a220514a62e2a5d2313182647ada88015a",
+      "loss": [
+        1.248593838778409,
+        0.5021463955965909,
+        0.23473603959517045,
+        0.19657721502130682,
+        0.19384434925426136,
+        0.19071668590198865,
+        0.19050186434659092,
+        0.18483054421164774
+      ]
+    },
+    "swin_x2_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "cf7a01b20ee16e116befc4a91fc8de735fb8ea86c225aab5cc802fcce476f8c0",
+      "loss": [
+        1.092529296875,
+        0.3381095906047078,
+        0.20733186003449675,
+        0.19043243011870942,
+        0.18541771826806006,
+        0.1809435242491883,
+        0.17620090236911526,
+        0.177039747362013
+      ]
+    },
+    "swin_x0_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "00f51a39f39741e8c3aef89c6b575516ce671b5593ef9a0458cc42796b263e0a",
+      "loss": [
+        1.1431136067708334,
+        0.3956503018465909,
+        0.20391531279592803,
+        0.18921895345052084,
+        0.187384033203125,
+        0.18247395833333332,
+        0.17647331468986743,
+        0.17721637147845645
+      ]
+    },
+    "swin_x1_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "0db03b3778d2175b5c3e3c331f7faf5baf1e29ce409f8b8e91544655fe4ac0e4",
+      "loss": [
+        1.2346281960227272,
+        0.5049955166903409,
+        0.23732100053267047,
+        0.1961454190340909,
+        0.19011798650568182,
+        0.1857643377130682,
+        0.18454988236860795,
+        0.18104210316051136
+      ]
+    },
+    "swin_x2_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "fe6c0dfe39572362ab3b8556a0c8bece578d0a758cbaf0326ad44676b5747dcd",
+      "loss": [
+        1.1043161525974026,
+        0.3474920099431818,
+        0.20217803558745942,
+        0.18684430803571428,
+        0.18373218090503246,
+        0.17783838841822242,
+        0.17531009030032468,
+        0.17279198584618508
+      ]
+    },
+    "dino_x0_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "7cda3adf84146993075cc660ce0ecc6093a403fd3f2fd2886a6c90b929781830",
+      "loss": [
+        0.9318587239583334,
+        0.18158854166666666,
+        0.178359375,
+        0.16667528557054925,
+        0.16029590953480113,
+        0.15792315858783143,
+        0.1565652003432765,
+        0.1563449744022254
+      ]
+    },
+    "dino_x1_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "7624e8cd36a5ad03a7c3ef719e0358074438c7654c2ea4ae172356197d0e6ea0",
+      "loss": [
+        1.0456493252840908,
+        0.2000401056463068,
+        0.17801259543678977,
+        0.16884077592329547,
+        0.1624730224609375,
+        0.15906879216974432,
+        0.15780894886363636,
+        0.15708900035511364
+      ]
+    },
+    "dino_x2_42": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "aec656a53119a41c81116fd61f0ddabe5418237de6f3b15d292b94d3589612c2",
+      "loss": [
+        0.7869616857751623,
+        0.1776972941609172,
+        0.17048880440848213,
+        0.1599962110643263,
+        0.15647294477982954,
+        0.15510688286323052,
+        0.15401998148336038,
+        0.1535598239650974
+      ]
+    },
+    "dino_x0_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "569dcf4e819a395b869224b50babb8756da7a8090e0eb49a38d9c5f69bc388a7",
+      "loss": [
+        0.9744933712121212,
+        0.1916208533084754,
+        0.18080644087357955,
+        0.16692399458451704,
+        0.15967976888020832,
+        0.1568377130681818,
+        0.15561118386008524,
+        0.15524822813091857
+      ]
+    },
+    "dino_x1_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "7f67c5e0c04329ccb73d7a947e89efb202456a7f4e4771a1310c2fcc703419e7",
+      "loss": [
+        1.2231352982954546,
+        0.2145011541193182,
+        0.17994171697443181,
+        0.17225417258522727,
+        0.16394313742897726,
+        0.1599683283025568,
+        0.15839476429332386,
+        0.1576324795809659
+      ]
+    },
+    "dino_x2_43": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "3da24d0fb9de009221bc616622ada321ac6e260c4121cb0cd6406dc705e8507a",
+      "loss": [
+        0.8573850953733766,
+        0.18493010285612824,
+        0.17534758332487824,
+        0.16269970386059254,
+        0.1580141696682224,
+        0.15598848417207792,
+        0.15484465363737826,
+        0.15443926922686688
+      ]
+    },
+    "dino_x0_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "sha256": "7a97b516cf40c003a8908eb1c0f57592c50efa2d69f8c2f5899c0905694aee49",
+      "loss": [
+        0.910774813565341,
+        0.17898999763257575,
+        0.16918937914299242,
+        0.16016405510179924,
+        0.15623838482481062,
+        0.15429278749408143,
+        0.15348138982599432,
+        0.15326641660748105
+      ]
+    },
+    "dino_x1_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "sha256": "06a8d41fafcfbf67e75365745a9c6a28e42f292a1bc3ff5bd027f8bbb5f408a6",
+      "loss": [
+        1.1353315873579546,
+        0.20427765447443183,
+        0.18124171031605113,
+        0.17596939364346592,
+        0.1660330477627841,
+        0.1599436368075284,
+        0.15802294921875,
+        0.1567176513671875
+      ]
+    },
+    "dino_x2_44": {
+      "origin": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/optimization.py": "e73a549ce41256bde03af635405fd7ea9e9eaecf6e39f50d8037d536cfbf74b1",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "plan": "d506e217961a80c8e17750181733b290cc7bcdda61a5a5c66e7c4a7459bc5e1b",
+        "original": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e"
+      },
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "sha256": "306cad113342d70525c1d256162599bb5c3554fd3ee42be45a1be6e814db63ba",
+      "loss": [
+        1.0787267907873377,
+        0.20171879755986202,
+        0.1732635260247565,
+        0.1640230570211039,
+        0.15845693613027598,
+        0.15577785739650973,
+        0.1551420137479708,
+        0.1544748915635146
+      ]
+    }
+  },
+  "linear": {
+    "r50v2_x0": {
+      "inverse_temperature": 19.298846832894483,
+      "inner": [
+        [
+          900,
+          600
+        ],
+        [
+          750,
+          600
+        ],
+        [
+          1050,
+          450
+        ]
+      ],
+      "correct": 1632,
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "n": 1650
+    },
+    "r50v2_x1": {
+      "inverse_temperature": 12.871651312644826,
+      "inner": [
+        [
+          750,
+          500
+        ],
+        [
+          625,
+          500
+        ],
+        [
+          875,
+          375
+        ]
+      ],
+      "correct": 1335,
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "n": 1375
+    },
+    "r50v2_x2": {
+      "inverse_temperature": 17.34228393044439,
+      "inner": [
+        [
+          1050,
+          700
+        ],
+        [
+          875,
+          700
+        ],
+        [
+          1225,
+          525
+        ]
+      ],
+      "correct": 1891,
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "n": 1925
+    },
+    "convnext_x0": {
+      "inverse_temperature": 14.841123406520344,
+      "inner": [
+        [
+          900,
+          600
+        ],
+        [
+          750,
+          600
+        ],
+        [
+          1050,
+          450
+        ]
+      ],
+      "correct": 1623,
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "n": 1650
+    },
+    "convnext_x1": {
+      "inverse_temperature": 15.92451154922717,
+      "inner": [
+        [
+          750,
+          500
+        ],
+        [
+          625,
+          500
+        ],
+        [
+          875,
+          375
+        ]
+      ],
+      "correct": 1353,
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "n": 1375
+    },
+    "convnext_x2": {
+      "inverse_temperature": 33.30291595644668,
+      "inner": [
+        [
+          1050,
+          700
+        ],
+        [
+          875,
+          700
+        ],
+        [
+          1225,
+          525
+        ]
+      ],
+      "correct": 1916,
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "n": 1925
+    },
+    "swin_x0": {
+      "inverse_temperature": 18.387169716715576,
+      "inner": [
+        [
+          900,
+          600
+        ],
+        [
+          750,
+          600
+        ],
+        [
+          1050,
+          450
+        ]
+      ],
+      "correct": 1641,
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "n": 1650
+    },
+    "swin_x1": {
+      "inverse_temperature": 22.336701308084884,
+      "inner": [
+        [
+          750,
+          500
+        ],
+        [
+          625,
+          500
+        ],
+        [
+          875,
+          375
+        ]
+      ],
+      "correct": 1365,
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "n": 1375
+    },
+    "swin_x2": {
+      "inverse_temperature": 21.335642368831905,
+      "inner": [
+        [
+          1050,
+          700
+        ],
+        [
+          875,
+          700
+        ],
+        [
+          1225,
+          525
+        ]
+      ],
+      "correct": 1920,
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "n": 1925
+    },
+    "dino_x0": {
+      "inverse_temperature": 14.516367312179641,
+      "inner": [
+        [
+          900,
+          600
+        ],
+        [
+          750,
+          600
+        ],
+        [
+          1050,
+          450
+        ]
+      ],
+      "correct": 1607,
+      "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+      "n": 1650
+    },
+    "dino_x1": {
+      "inverse_temperature": 11.766093716534089,
+      "inner": [
+        [
+          750,
+          500
+        ],
+        [
+          625,
+          500
+        ],
+        [
+          875,
+          375
+        ]
+      ],
+      "correct": 1343,
+      "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+      "n": 1375
+    },
+    "dino_x2": {
+      "inverse_temperature": 20.026641846856805,
+      "inner": [
+        [
+          1050,
+          700
+        ],
+        [
+          875,
+          700
+        ],
+        [
+          1225,
+          525
+        ]
+      ],
+      "correct": 1912,
+      "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+      "n": 1925
+    }
+  },
+  "isolated": "f3c4a23c5900099845af73e618a2325df6eb8c55d4a1b531fcaa7919acd8d889"
+}

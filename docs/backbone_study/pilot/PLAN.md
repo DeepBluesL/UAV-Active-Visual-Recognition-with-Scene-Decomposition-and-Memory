@@ -1,0 +1,7 @@
+# Training-only backbone screen
+
+Compare ImageNet-1K V1 ResNet50, ConvNeXt-Tiny, Swin-T and MobileNetV3-Small with a frozen penultimate descriptor and the repository's centered class-balanced ridge (penalty 1). Use identical 128-pixel clean inputs, RGB normalization, and a clean-only head per split. Exclude all 50 historical evaluation scenes and all 18 parked scenes. In each of the three X folds cross-fit the 82 training scenes using the four existing validation background groups. Fit only on permitted X bands, predict on the disjoint validation background's held X band (minimum separation 20 m). No fit or adaptation on masked views. Preserve all available candidates.
+
+Primary measure: mean per-scene accuracy over all visible directed same-band moves of 10–40 m, one clean crop plus one center-masked crop, averaged logits. Report both orders by enumerating directed moves. Secondary: single-view clean, center, corners, two clean, both center, both corners, and non-Hatchback subsets. Quantify uncertainty in paired differences using the same 10,000 resampled background groups for each model, conditional on the fitted heads. Do not treat correlated pairs as independent. Compare to ResNet50 and report gains and losses per scene.
+
+This screen concerns representation quality and robustness only. No active policy, target predictions or gate fit is involved. It cannot establish an improvement to final decisions. Use the official 1K V1 weights and check their hash prefixes. This is an exploratory screen, not an independent confirmatory trial.

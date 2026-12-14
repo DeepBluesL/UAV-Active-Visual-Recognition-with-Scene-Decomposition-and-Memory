@@ -1,0 +1,12 @@
+{
+  "files": {
+    "training.json": "dade73313e71f865f7eb7e36502357c7d7274afd61b79b967731e3dbba3155a1",
+    "predictions.json": "cabfea2e3d7161f829c6db8c3f7c7f2c864949b201ca9e9239ab4b135e0174f0",
+    "isolated.npz": "f3c4a23c5900099845af73e618a2325df6eb8c55d4a1b531fcaa7919acd8d889",
+    "split_lr.npz": "c4b261e5ccf7c201dfb32e998c7c735e0c99858593f20ff5b3a1e31bc9281499",
+    "linear.npz": "433b4b58f10e171c20c730ca0dd93edba503155d0795205956b10b94c11519e8",
+    "split_lr_gates.npz": "c5791ed345e1c8b43016c216ad3744009c1467fc858829e887e0fc04a486ff38",
+    "linear_gates.npz": "0088d8f1a43083632685085901ec89537b75f58f79d913dccc49b5c852431daf"
+  },
+  "max_error": 0.0
+}

@@ -1,0 +1,12 @@
+{
+  "weights": "resnet50-0676ba61.pth",
+  "sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+  "torch": "2.8.0+cu129",
+  "torchvision": "0.23.0+cu129",
+  "features": 2048,
+  "output": "f13801081e0ea915b22b8da88c3cdd829c6f7408f7380778043c2aacd56c1be5",
+  "runtime": 24.247546099999454,
+  "code": "9c849b6fbe00792880f63fe2088e253202598dff1bca8874f475f0975e7ffe34",
+  "plan": "d28e018b68cced66d29aaf7f6316d2ac399a05ae37c1b7aae136ca94d3d43064",
+  "folds": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a"
+}

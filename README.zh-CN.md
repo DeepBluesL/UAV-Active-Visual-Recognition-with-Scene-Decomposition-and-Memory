@@ -2,6 +2,16 @@
 
 **[English](README.md) | 简体中文**
 
+## 四组视觉骨干与候选范围对照
+
+**[英文研究报告 PDF](docs/backbone_study/UEVAVD_Report.pdf) · [在线阅读](docs/backbone_study/REPORT.md) · [实验与复算说明](docs/backbone_study/README.md) · [离线交互比较](docs/backbone_study/explorer.html)**
+
+在严格 X 留出、固定轨迹、hard 排除真实 Hatchback 的 20 个场景和三个种子上，交叉比较 ResNet50 V2、ConvNeXt-Tiny、Swin-T 和 DINOv2 ViT-S/14。主对照固定上游候选与门控，中心和四角遮挡等权平均。ConvNeXt-Tiny 相对 ResNet50 V2 提高 **0.17 个百分点**，配对 95% 区间为 **[−0.05，+0.45]**，未达到预设稳定判据。
+
+历史上游只有 83.75% 的轨迹提名过真实类别。在干净裁剪上，固定 ConvNeXt 多视角分数，把可选范围从访问过的首选类别扩大到五类，准确率从 83.13% 升至 91.30%。Swin-T 上游与 ConvNeXt 核验器合并五类分数达到 95.17%。两路同时降到 16 像素细节时，多分辨率训练核验头将结果从 51.06% 提高到 78.99%。这些结果沿用已查看过的测试场景，报告也保留了 DINOv2 训练失败与学习率对照。
+
+用 Python 3.11 以上版本和 NumPy 执行 `./run_backbone_study.ps1`，可直接从归档复算，无需下载原始图像或模型权重。
+
 **[遮挡与证据选择 · 清晰的一帧值得单独相信吗？](docs/semantic_evidence/README.zh-CN.md)**　在 hard 排除真实 Hatchback 的主比较中，中心与四角遮挡下，加入空间支持、跨视角一致性和候选互证得 82.051%，原融合器为 82.121%，直接相加为 82.289%。轮流只遮一帧，未遮挡帧单独投票比遮挡帧高 18.05 个百分点，但只听它仍未超过双帧平均。报告另列相同起点、候选和记忆下的跨策略比较。运行 `./run_semantic_evidence.ps1` 可复算。
 
 **[自适应融合 · 证据冲突时应该信哪一边？](docs/adaptive_fusion/README.zh-CN.md)**　在 hard 排除真实 Hatchback、五档画质等权比较下，按两路分数与分歧调权得 81.824%，训练选出的固定权重得 81.849%。加入清晰度后为 82.105%，九组种子配对均提升。只按清晰度调权也达到 82.137%，遮挡条件下完整模型相对固定权重的区间跨零。运行 `./run_adaptive_fusion.ps1` 可独立复算。

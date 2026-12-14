@@ -1,0 +1,1355 @@
+{
+  "inputs": {
+    "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+    "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+    "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+    "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+    "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+    "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+    "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+    "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+  },
+  "environment": {
+    "torch": "2.8.0+cu129",
+    "torchvision": "0.23.0+cu129",
+    "timm": "1.0.19",
+    "numpy": "2.1.2",
+    "device": "NVIDIA GeForce RTX 5090 D"
+  },
+  "epochs": 8,
+  "lr": 0.0003,
+  "fits": {
+    "r50v2_x0_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+      },
+      "loss": [
+        0.7818243963068182,
+        0.16363963734019887,
+        0.15303664698745265,
+        0.15002991647431344,
+        0.1486291318951231,
+        0.14802853670987215,
+        0.14764063054865056,
+        0.14757730195016572
+      ],
+      "sha256": "77c077faa93c7226863f9c336b347efa66e87a5b7073c7444fe632159ce4d493"
+    },
+    "r50v2_x1_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+      },
+      "loss": [
+        0.9440849609375,
+        0.16611693226207386,
+        0.15883815696022727,
+        0.15225518243963068,
+        0.14986270419034092,
+        0.14902812056107956,
+        0.14877150656960228,
+        0.14830788352272728
+      ],
+      "sha256": "e656ed066521b997e86532b4be443042fed9256c629718c3bb63e664afbd4fb4"
+    },
+    "r50v2_x2_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+      },
+      "loss": [
+        0.7241451907467532,
+        0.16297773881392044,
+        0.15660760260247564,
+        0.15239601828835228,
+        0.15241957627333605,
+        0.14996884829038148,
+        0.14998582716112013,
+        0.15002162388392856
+      ],
+      "sha256": "2c5268b29a0a1be72e01eb6bd8bab5f3894a2c3a251aa0306b972d534d654faa"
+    },
+    "r50v2_x0_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+      },
+      "loss": [
+        0.8281962446732954,
+        0.16380104758522726,
+        0.1542916777639678,
+        0.1500572158351089,
+        0.14937178178267047,
+        0.14866382020892518,
+        0.14784371115944603,
+        0.1484643369732481
+      ],
+      "sha256": "570ba5805291fa9d6a505d736c33c0dfd6225e31f0e008244bd055832930d7e3"
+    },
+    "r50v2_x1_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+      },
+      "loss": [
+        0.9685193536931819,
+        0.16562086070667614,
+        0.15881036931818182,
+        0.15135860928622158,
+        0.1496277743252841,
+        0.1486297052556818,
+        0.14842055442116478,
+        0.1478714932528409
+      ],
+      "sha256": "a10e05451ec226f73d41f8c8cbfbe211fed3c99dcbddb2f72c0e5814fc4fb549"
+    },
+    "r50v2_x2_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+      },
+      "loss": [
+        0.7708271611201298,
+        0.16631788377637988,
+        0.1545719612418831,
+        0.15770523665787337,
+        0.1522456340046672,
+        0.15284125786323052,
+        0.14987277736911525,
+        0.14940956016639612
+      ],
+      "sha256": "f3c7fe77c37bdb7b01c002fc62830792b1c19b7c3f9c646e473fe0ec7553b9c9"
+    },
+    "r50v2_x0_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+      },
+      "loss": [
+        0.8636367335464015,
+        0.1634896573153409,
+        0.1533583115086411,
+        0.15127812241062974,
+        0.14951771129261363,
+        0.1487539580374053,
+        0.148433486476089,
+        0.14832457571318655
+      ],
+      "sha256": "78a9b82d4c5b58b4aae033c4559ae519ac4ef9408a3cab59381316257d9c3a59"
+    },
+    "r50v2_x1_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+      },
+      "loss": [
+        0.9836645951704546,
+        0.16622874866832385,
+        0.15772727272727272,
+        0.15414289994673294,
+        0.15070799671519886,
+        0.1499590731534091,
+        0.14928376908735796,
+        0.14946855024857955
+      ],
+      "sha256": "5bb9966d6a261da9b1fee587c6c66d55a1cc30ade1fe367a3cd2f370489c32f2"
+    },
+    "r50v2_x2_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+      },
+      "loss": [
+        0.7526635425121754,
+        0.1672661323051948,
+        0.15386842405641235,
+        0.15111191786728895,
+        0.15056704038149352,
+        0.14989685851258117,
+        0.14929218242694806,
+        0.14951381138392858
+      ],
+      "sha256": "4de27740fce42f7720825391090ab3fedf06dadd892499dbdad6b17b1907a6e7"
+    },
+    "convnext_x0_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+      },
+      "loss": [
+        0.5601942767518939,
+        0.15515393806226327,
+        0.14939852627840908,
+        0.14810532078598485,
+        0.14758140795158617,
+        0.14730262525153884,
+        0.14722327954841383,
+        0.14723833488695548
+      ],
+      "sha256": "68bf898f92a44fd6e01ea064a87eeb50e29bcda9c476aa3925bc3dbab70c3719"
+    },
+    "convnext_x1_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+      },
+      "loss": [
+        0.7319422496448864,
+        0.15701679021661932,
+        0.15125997647372158,
+        0.1492559148615057,
+        0.14812220348011362,
+        0.14777220569957386,
+        0.14748081276633523,
+        0.14754756303267044
+      ],
+      "sha256": "ed1a84f73ccd1a285f455e9b783ca687bb8db7b01f2501926c2b8704b72d11e9"
+    },
+    "convnext_x2_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+      },
+      "loss": [
+        0.48906100979099026,
+        0.1535768662489854,
+        0.14933357536018668,
+        0.14780674525669643,
+        0.1476016988382711,
+        0.14739314884334415,
+        0.1472505485237419,
+        0.14727741984577922
+      ],
+      "sha256": "d07d28b47335a3613ac6fed0f0e18079f669dbe98c36dfc0f2c2c32b6e3b5885"
+    },
+    "convnext_x0_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+      },
+      "loss": [
+        0.6855782433712121,
+        0.15437766335227274,
+        0.14972430604876893,
+        0.14814823959812973,
+        0.14756088719223484,
+        0.1473599520596591,
+        0.14728739420572917,
+        0.14715466123638732
+      ],
+      "sha256": "34179f99ee10e612136ef736f0d36e6020038055577b4ce40cc24bc6f1e46d46"
+    },
+    "convnext_x1_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+      },
+      "loss": [
+        0.8014557883522727,
+        0.1580880459872159,
+        0.15151882102272726,
+        0.14852617853338068,
+        0.1478995361328125,
+        0.14754892800071023,
+        0.1473367032137784,
+        0.1472440185546875
+      ],
+      "sha256": "2edf190ae0b828508b2503909e39fcd54ac7a31bd5db9b05ea0fe1bada77402f"
+    },
+    "convnext_x2_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+      },
+      "loss": [
+        0.6102713448660714,
+        0.15334315708705357,
+        0.1484152736911526,
+        0.14764280641233765,
+        0.14731093369521103,
+        0.14726342139306006,
+        0.14701481014103085,
+        0.1470500678520698
+      ],
+      "sha256": "0f5b8d6c47d387c25f3b820139e0fd480449abeab015c82d3ab26040be152b72"
+    },
+    "convnext_x0_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+      },
+      "loss": [
+        0.5370468232125947,
+        0.1547729307232481,
+        0.14898832378965435,
+        0.1477531201911695,
+        0.1474667080965909,
+        0.14721832275390626,
+        0.14711867823745264,
+        0.14712488347833808
+      ],
+      "sha256": "66f45ca65e72c3a000ada0fae8b53f2a15331387e0de260ac2e75a993e4bc5bf"
+    },
+    "convnext_x1_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+      },
+      "loss": [
+        0.741900390625,
+        0.15444337047230114,
+        0.15016801313920455,
+        0.14855670720880682,
+        0.14780396617542613,
+        0.14756722745028408,
+        0.14737615411931818,
+        0.14738831676136363
+      ],
+      "sha256": "a610dd754f4c15dd632ed1eb939ea5118b6beba6b19f087eca63be0e238958b4"
+    },
+    "convnext_x2_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+      },
+      "loss": [
+        0.5099285333806818,
+        0.15448419744318181,
+        0.1491550514914773,
+        0.1478152426187094,
+        0.1474872856635552,
+        0.14722061751724838,
+        0.14711669921875,
+        0.14706270292207793
+      ],
+      "sha256": "5cb7a5dcd1a294003a1234bcdc1f730e0b552e9b2e6d96313c65fbecc712a19d"
+    },
+    "swin_x0_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b"
+      },
+      "loss": [
+        0.5888036739464962,
+        0.16453788988517992,
+        0.15335149591619318,
+        0.15112350926254736,
+        0.14911035711115056,
+        0.1487320223721591,
+        0.14847039425011838,
+        0.14833556204131154
+      ],
+      "sha256": "116292494565092b0f3bf236a007762bae806a22053684e278c55e5a35982ab0"
+    },
+    "swin_x1_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b"
+      },
+      "loss": [
+        0.8385588600852273,
+        0.183547119140625,
+        0.1590342684659091,
+        0.15489061390269887,
+        0.15209538130326705,
+        0.15055267888849433,
+        0.15019216086647727,
+        0.15009523703835229
+      ],
+      "sha256": "fdfc7279a86667151fc3ad1c56cacc7a3c0b64f45d95b1f40a64b4e875aa5d2d"
+    },
+    "swin_x2_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b"
+      },
+      "loss": [
+        0.6002091365665584,
+        0.16298923244724026,
+        0.15501055828936688,
+        0.15118194183745942,
+        0.14972524667715098,
+        0.14897251674107143,
+        0.1487348918171672,
+        0.14821458692674513
+      ],
+      "sha256": "d0b26e8731718850737eadd243c460b6b0428b97ddedebb2957b68a214b48db1"
+    },
+    "swin_x0_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b"
+      },
+      "loss": [
+        0.6562331321022727,
+        0.17470360958214962,
+        0.1549933416193182,
+        0.15168912020596592,
+        0.15040596701882103,
+        0.14942835027521306,
+        0.14912228670987215,
+        0.14890711004083806
+      ],
+      "sha256": "b242ffb34b1762067020467ba7d6ebac39c01fb0a2f62b292daea687438e80a9"
+    },
+    "swin_x1_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b"
+      },
+      "loss": [
+        0.8310427024147727,
+        0.18416594904119318,
+        0.15987896173650568,
+        0.15428879616477273,
+        0.15132813609730114,
+        0.1507543390447443,
+        0.14976191850142045,
+        0.14981174538352274
+      ],
+      "sha256": "d64ff4f34049f2ac122432e03007b0eeee2660c5b48164b9ec86ee4690d1a3aa"
+    },
+    "swin_x2_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b"
+      },
+      "loss": [
+        0.557953023538961,
+        0.1680549126166802,
+        0.15651692179890422,
+        0.15275544401887176,
+        0.15079735693993507,
+        0.14979438286323052,
+        0.14889840262276785,
+        0.1487256176440747
+      ],
+      "sha256": "d5de252ba3ff42bb42389b390a654572df5d91216c74f34d5139f149508c0eff"
+    },
+    "swin_x0_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b"
+      },
+      "loss": [
+        0.6555078125,
+        0.1722314268169981,
+        0.1535016054095644,
+        0.15100717255563448,
+        0.14992867209694602,
+        0.14908523097182766,
+        0.14876391786517518,
+        0.14887757272431346
+      ],
+      "sha256": "2671d4f39c9625d737b72dae2ec1eeaca11e175e5d74309f21470c417145f34c"
+    },
+    "swin_x1_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b"
+      },
+      "loss": [
+        0.872537109375,
+        0.18280593039772727,
+        0.16149216530539773,
+        0.1552486572265625,
+        0.15286672141335228,
+        0.15134095348011364,
+        0.15064762739701704,
+        0.15029245827414772
+      ],
+      "sha256": "a8067ff309d4ef89ca5cb9234b7edac8c0e54bed4b07ab9c68062eb85fa87ba7"
+    },
+    "swin_x2_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b"
+      },
+      "loss": [
+        0.70775390625,
+        0.17991683365462663,
+        0.15586153104707792,
+        0.15189884334415585,
+        0.14983934278612013,
+        0.1490532733867695,
+        0.14885664506392046,
+        0.14894179307021105
+      ],
+      "sha256": "82532a59047fc287165ac2ffb189ab89a9c3a6bc75d14e1452f3ebaecd964b0e"
+    },
+    "dino_x0_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+      },
+      "loss": [
+        4.165365471117425,
+        1.7910279060132577,
+        1.7081537050189395,
+        1.6422866358901516,
+        1.6065694543087121,
+        1.5905709931344696,
+        1.5884525923295454,
+        1.5846419270833334
+      ],
+      "sha256": "ef62deb1f61c37b764968a7cb48d0838f32b00d80cbcbcf7ac344753e7412902"
+    },
+    "dino_x1_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+      },
+      "loss": [
+        4.318564275568182,
+        1.9086803977272728,
+        1.8287476917613636,
+        1.6327707741477273,
+        1.606935546875,
+        1.6072485795454545,
+        1.5924925426136363,
+        1.5948872514204546
+      ],
+      "sha256": "f89e3f35bf623f74f98eaddf5d366bb62475ec6be070eb564747a399bf311b51"
+    },
+    "dino_x2_42": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 42,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+      },
+      "loss": [
+        3.70331346387987,
+        1.7948243455762987,
+        1.5991464590097402,
+        1.6363533634334415,
+        1.5772039874188313,
+        1.5639158887987012,
+        1.533015041599026,
+        1.5241383421266235
+      ],
+      "sha256": "a834dac2486e6d51697a7bce2693b4ea7d7a00dbfda69b60bad7ac291a534e9d"
+    },
+    "dino_x0_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+      },
+      "loss": [
+        3.94807587594697,
+        1.8340895774147727,
+        1.663981563683712,
+        1.6171391157670454,
+        1.5860546875,
+        1.572070164535985,
+        1.5575972123579545,
+        1.5562951290246212
+      ],
+      "sha256": "7481cef58dc41415a2f3da4de81ce54e49f065ca4b0656eb9ac481b0d4a8e7dd"
+    },
+    "dino_x1_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+      },
+      "loss": [
+        4.040531605113636,
+        1.8727283380681818,
+        1.7137935014204546,
+        1.6246551846590909,
+        1.5790417258522726,
+        1.564301846590909,
+        1.5644332386363637,
+        1.5497844460227272
+      ],
+      "sha256": "da2b8d3f7cac3ac61a8433489854dc45d929c6a22bb1098aa233a44023d9fc55"
+    },
+    "dino_x2_43": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 43,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+      },
+      "loss": [
+        3.679204291801948,
+        1.836048346185065,
+        1.6323049411525974,
+        1.6062498731737014,
+        1.5630032467532466,
+        1.534720221185065,
+        1.528222275771104,
+        1.5035947646103895
+      ],
+      "sha256": "824405f7abbb9c288f8c8e5e4bf1c8666b79782041c5a32c18c059f65b52056b"
+    },
+    "dino_x0_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 0,
+        "n": 1650,
+        "rows": "9a147b011e089761ccadfb405c62075e38287de41a2f248459584490870566b1",
+        "weights": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+      },
+      "loss": [
+        4.7843309067234845,
+        1.7571913470643938,
+        1.6683448745265153,
+        1.6156254438920454,
+        1.5960256865530302,
+        1.5795444187973484,
+        1.5682739997632575,
+        1.5634241832386364
+      ],
+      "sha256": "2b89b670e993314d3135d0c7908d8df85f3c4145ae8e98738123ebcafc51d6e2"
+    },
+    "dino_x1_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 1,
+        "n": 1375,
+        "rows": "5efe3dea9d4de3febc29b62e6556bfdfe557084148ccf100a688bffae5ca7bba",
+        "weights": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+      },
+      "loss": [
+        4.670655539772727,
+        1.7199016335227273,
+        1.669838955965909,
+        1.6248849431818182,
+        1.598352627840909,
+        1.585289950284091,
+        1.5812265625,
+        1.5796029829545455
+      ],
+      "sha256": "d6129b53cb5fa186b842f237ddfd0b25567f5c7b8c2c7dc3be172ca186a731f4"
+    },
+    "dino_x2_44": {
+      "signature": {
+        "inputs": {
+          "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+          "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+          "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+          "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+          "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+          "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+          "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+          "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+        },
+        "env": {
+          "torch": "2.8.0+cu129",
+          "torchvision": "0.23.0+cu129",
+          "timm": "1.0.19",
+          "numpy": "2.1.2",
+          "device": "NVIDIA GeForce RTX 5090 D"
+        },
+        "seed": 44,
+        "fold": 2,
+        "n": 1925,
+        "rows": "bc09fabbc5ae6dacbc9a6254c6b590113d1d8791fde795aa3ac06caec7639a11",
+        "weights": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+      },
+      "loss": [
+        3.972972301136364,
+        1.7450960075081168,
+        1.6441157670454545,
+        1.6139978185876624,
+        1.5966905945616883,
+        1.5853066659902597,
+        1.569023057021104,
+        1.5637354149756493
+      ],
+      "sha256": "e12792c61e6eff5aef36bba99ac30e5c528276ce4c8292263ba1aa2c15a49840"
+    }
+  }
+}

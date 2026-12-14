@@ -1,0 +1,12 @@
+{
+  "weights": "convnext_tiny-983f1562.pth",
+  "sha256": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+  "torch": "2.8.0+cu129",
+  "torchvision": "0.23.0+cu129",
+  "features": 768,
+  "output": "d0b60d3885a9926ee7a74ce0bf6fefed3040ca5d124749a7c5dba4d4c0760514",
+  "runtime": 17.688934799996787,
+  "code": "9c849b6fbe00792880f63fe2088e253202598dff1bca8874f475f0975e7ffe34",
+  "plan": "d28e018b68cced66d29aaf7f6316d2ac399a05ae37c1b7aae136ca94d3d43064",
+  "folds": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a"
+}

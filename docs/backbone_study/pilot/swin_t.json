@@ -1,0 +1,12 @@
+{
+  "weights": "swin_t-704ceda3.pth",
+  "sha256": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b",
+  "torch": "2.8.0+cu129",
+  "torchvision": "0.23.0+cu129",
+  "features": 768,
+  "output": "9dd25143d87b3b3521dac0343b448ea52523272c45aa89baf8015471ddfc6e97",
+  "runtime": 29.81236219999846,
+  "code": "9c849b6fbe00792880f63fe2088e253202598dff1bca8874f475f0975e7ffe34",
+  "plan": "d28e018b68cced66d29aaf7f6316d2ac399a05ae37c1b7aae136ca94d3d43064",
+  "folds": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a"
+}

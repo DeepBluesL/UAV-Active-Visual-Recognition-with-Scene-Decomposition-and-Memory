@@ -3,6 +3,7 @@
 /output/
 /tmp/
 *.pdf
+!docs/backbone_study/UEVAVD_Report.pdf
 *.pt
 *.pth
 *.ckpt
@@ -20,6 +21,10 @@
 !docs/rq4/evidence.npz
 !docs/adaptive_fusion/sharpness.npz
 !docs/semantic_evidence/maps.npz
+!docs/backbone_study/*.npz
+!docs/backbone_study/optimization/*.npz
+!docs/backbone_study/pilot/*.npz
+!docs/backbone_study/pilot/v2/*.npz
 *.npy
 *.part
 

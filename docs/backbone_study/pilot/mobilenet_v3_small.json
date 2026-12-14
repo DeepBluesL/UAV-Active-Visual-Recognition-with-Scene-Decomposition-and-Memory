@@ -1,0 +1,12 @@
+{
+  "weights": "mobilenet_v3_small-047dcff4.pth",
+  "sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+  "torch": "2.8.0+cu129",
+  "torchvision": "0.23.0+cu129",
+  "features": 576,
+  "output": "65d5d7c10939bf98192c4af3c8c0bb593ec8968048b8f62fa77ef2592ba952e1",
+  "runtime": 5.75067449999915,
+  "code": "9c849b6fbe00792880f63fe2088e253202598dff1bca8874f475f0975e7ffe34",
+  "plan": "d28e018b68cced66d29aaf7f6316d2ac399a05ae37c1b7aae136ca94d3d43064",
+  "folds": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a"
+}

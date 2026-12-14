@@ -29,3 +29,7 @@ docs/adaptive_fusion/*.gz binary
 docs/semantic_evidence/*.json -text
 docs/semantic_evidence/*.npz binary
 docs/semantic_evidence/*.gz binary
+docs/backbone_study/**/*.json -text
+docs/backbone_study/**/*.npz binary
+docs/backbone_study/*.gz binary
+docs/backbone_study/*.pdf binary

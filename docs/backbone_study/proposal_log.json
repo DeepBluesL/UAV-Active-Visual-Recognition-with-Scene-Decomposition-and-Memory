@@ -1,0 +1,14 @@
+{
+  "sha256": "9b2dce22f5a0b209ac8d357b08468166fae756abe289d253a1bf331b42b069ab",
+  "source": "fb89efc73b3ffe12d296f97b2f2a98741ece4a914ff5aa96aad55e5b680bf31e",
+  "inputs": {
+    "strict_views/backbones/common.py": "4efb7cd00ddec3b3fc8e46d2459c4a626f9361196a932cae2c09e8e832622133",
+    "docs/backbone_study/PLAN.md": "c8d6dbcd720c637f874050c3c21ac08c1742f7dd4ffb3e1688fba6edabe3a7ad",
+    "docs/strict_views/context_edges.json": "ece88972f86633b80e31b41334ca92cdd7cd65b034543d62d06fd8af17446b00",
+    "docs/strict_views/split.json": "f0366a925676fabf4dc8dc7b4d750e371972532d3c9ec6ff985070b23cf6bce7",
+    "docs/strict_views/fits.json": "af133f5c88808b59c933d0d8bf02b00a549cca2698f69da7b338ac52225d1799",
+    "docs/adaptive_fusion/fits.json": "1d627b4d04d6ced676ab6ab80324bee6d585ecaff5c84311336d4c4f6192d75a",
+    "strict_views/backbones/vision.py": "e3a41c05e634142084c27f76a4e9666a6fd76568cb44f7f70d35dba87adb6f3c",
+    "strict_views/backbones/proposals.py": "b772f44d3a979ad24f3b0998024872a8bf3e86202f4b6c2d3196549d86e0ea90"
+  }
+}
