@@ -1,97 +1,45 @@
-# UAV Active Visual Recognition with Scene Decomposition and Memory
+# When the Conflicts Change
 
-**English | [简体中文](README.zh-CN.md)**
+**Paired Evaluation of Evidence Selection in Active Vision** · UAV recognition on UEVAVD
 
-Where should a UAV move, how far should it travel, and when should it stop observing an occluded target? This project builds a discrete active viewing environment from UEVAVD multiview images and combines **SAM scene decomposition, GRU memory, and deep reinforcement learning** to balance vehicle recognition against movement cost.
+**English** · [简体中文](README.zh-CN.md)
 
-This independent research implementation follows the [UEVAVD paper, arXiv v1](https://arxiv.org/abs/2411.04348v1). It includes four learned policies, three reference policies, and a complete workflow for training, evaluation, and trajectory verification across five random seeds. **This is not the authors' official code and does not claim to reproduce the paper's results exactly.**
+[English report · PDF](docs/backbone_study/UEVAVD_Report.pdf) · [Read online](docs/backbone_study/REPORT.md) · [Tables](docs/backbone_study/tables/) · [Offline explorer](docs/backbone_study/explorer.html) · [Reproduction guide](docs/backbone_study/README.md)
 
-## Four backbones and a change in the decision rule
+A UAV sees a partly hidden vehicle. It can spend its remaining flight budget on another view, but the new image may suggest a different class. **Where should it move, which observations should it keep, and what if no view ranked the correct class first?**
 
-**[English research report (PDF)](docs/backbone_study/UEVAVD_Report.pdf) · [Read online](docs/backbone_study/REPORT.md) · [Results and reproduction](docs/backbone_study/README.md) · [Offline comparison tool](docs/backbone_study/explorer.html)**
+We reconstructed the active viewing task from [Jiang et al., UEVAVD](https://arxiv.org/abs/2411.04348v1), compared seven movement policies, and replayed their observations to isolate how visual evidence affects the final decision. On the same paths, a classifier can rank the correct class second in every view while its competitors change from view to view. Pooling scores across all five classes lets that consistent evidence count.
 
-We crossed ResNet50 V2, ConvNeXt-Tiny, Swin-T and DINOv2 ViT-S/14 on the same buffered-X trajectories. The primary test kept the historical labels and source gate fixed. Under two verifier masks, ConvNeXt-Tiny gained **0.17 percentage points** over ResNet50 V2, with a paired 95% interval of **[−0.05, +0.45]**. This falls short of the planned stability criterion.
+![From a sequence of views to a vehicle label](docs/backbone_study/figures/pipeline.png)
 
-On clean crops the historical classifier proposed the truth on just 83.75% of paths. Allowing all five labels while keeping the same ConvNeXt scores raised accuracy from 83.13% to 91.30%. A Swin-T upstream and a ConvNeXt verifier reached 95.17% by combining five-way scores. At 16-pixel detail on both inputs, training the verifier head across resolutions improved that combination from 51.06% to 78.99%. These are exploratory results on 20 hard scenes excluding true Hatchback, with fixed paths and three seeds. The report includes the failed DINOv2 recipe, optimization controls, the original reproduction and the data audit.
+## Three experiments that explain the result
 
-Run `./run_backbone_study.ps1` with Python 3.11+ and NumPy to recount the published results without images or GPU weights.
+On the hard scenes excluding true Hatchback, we held the flight paths fixed and changed one part of the decision process at a time. Differences are percentage points with paired 95% intervals.
 
-## Can a simple rule explain the gate?
+| Intervention | Before | After | Difference [95% interval] |
+|---|---:|---:|---:|
+| Fixed proposals under masks, ResNet50 V2 → ConvNeXt-Tiny verifier | 82.656% | 82.826% | +0.171 [−0.053, +0.452] |
+| Same clean ConvNeXt scores, historical top-1 labels → all five classes | 83.13% | 91.30% | +8.17 [+5.99, +10.43] |
+| Both branches at 16 pixels, clean → mixed-resolution verifier training | 51.06% | 78.99% | +27.94 [+23.37, +32.17] |
 
-When two views disagree, the learned gate decides whether to keep the previous prediction or accept the new one. The Pickup rule rejects a new Pickup prediction whenever the stored prediction is a different class.
+**The biggest constraint changed with the input.** On clean images, the upstream classifier determined which answers were available. When both branches lost detail, the training resolution of the verifier mattered most. The first row is the planned backbone comparison. The other two follow-ups investigate those mechanisms.
 
-We replayed identical trajectories from the ResNet18 controller on the hard split using three seeds (42–44) and a 40 m budget. **Changing the classifier changes which trajectories contain conflicting predictions.** Requiring both classifiers to encounter a conflict at the same start reduced the agreement gap from **10.32 to 3.84 percentage points**.
+## Reproduce the results
 
-| Hard split, buffered X | ResNet18 | ResNet50 |
-|---|---:|---:|
-| Gate–rule agreement on each classifier's own conflicts | 72.19% | 82.51% |
-| Gate–rule agreement on 6,072 shared conflicts | 79.33% | 83.17% |
-| Pickup rule accuracy across all 45,375 runs | 76.17% | 81.14% |
-| Gate accuracy across all 45,375 runs | 77.70% | 82.48% |
+From a full checkout, run the following in the repository root with Python 3.11+ and NumPy. Verification checks the archived predictions, counts, intervals and streaming decisions on CPU. Recount rebuilds the results from those predictions. Neither step needs images or pretrained weights.
 
-Agreement measures whether the two decisions match, even when both are wrong. Accuracy measures whether the final prediction is correct. Both test splits had been examined previously, so these results are exploratory.
-
-### When the Conflicts Change
-
-The [paired evidence study](docs/conflict_pairs/README.zh-CN.md) follows the first conflicting prediction on each shared path. Of 6,072 hard runs where both classifiers encountered a conflict, only 2,186 (36.00%) had the same ordered labels at the same step. On those events, the matched gates chose different actions 11.71% of the time.
-
-When transferring a gate trained with ResNet18 to ResNet50 on ResNet18 trajectories, sorting each probability vector improved accuracy by 1.66 percentage points across nine seed pairs. Excluding Hatchback reduced the gain to 0.24 points, with a background-group interval spanning zero. Run `./run_conflict_pairs.ps1` to recount the study from the included records.
-
-The [Hatchback exclusion study](docs/reliable_gate/README.zh-CN.md) traces 2,003 of the 2,259 net gains to Hatchback. On the other four classes, adding a crop verifier to the sorted gate raised hard accuracy from 81.35% to 82.65% across all nine seed pairs. The verifier alone reached 82.66%. Reusing existing raw and SAM features instead raised accuracy to 81.71%, but the gain was uncertain when we also excluded Hatchback from downstream training. Run `./run_reliable_gate.ps1` to recount both comparisons.
-
-The [RQ4 experiment](docs/rq4/README.zh-CN.md) changes only the detail available to the crop verifier. Reducing the crop from 128 to 16 pixels cost the verifier 4.99 percentage points on the same four classes. Fusion lost 1.03 points. At 32 pixels, fusion beat the verifier by 1.42 points and the sorted gate by 0.73 points. At 8 pixels, it matched the gate within 0.01 points. Run `./run_rq4.ps1` to verify the paired results and equal-area occlusion controls.
-
-The [adaptive fusion study](docs/adaptive_fusion/README.zh-CN.md) tests whether disagreement can guide verifier weights. Across five equally weighted resolutions, score-based routing reached 81.824% versus 81.849% for a constant fitted on training data. Adding crop sharpness raised accuracy to 82.105%. Sharpness alone as the weight predictor reached 82.137%, and the joint model showed no clear advantage over the constant on occlusions. Run `./run_adaptive_fusion.ps1` for a paired recount.
-
-The [paired occlusion study](docs/semantic_evidence/README.zh-CN.md) tests spatial support, agreement between views and cross-checks of the proposed classes. Under center and corner masks, the extended model reached 82.051% versus 82.121% for the previous model and 82.289% for a direct sum. A one-sided mask experiment shows why discarding the occluded view can hurt. Run `./run_semantic_evidence.ps1` to reproduce the comparisons.
-
-### Research reports
-
-- [Classifier transfer](docs/gate_transfer/README.zh-CN.md) compares training targets, two controllers and trajectories truncated to equal move counts.
-- [Gate ablations](docs/gate_shift/README.zh-CN.md) investigate why agreement fell from 97.90% in the historical experiment to 72.19% under the stricter split.
-- The [leakage audit](docs/leakage_audit/README.zh-CN.md) motivated a [buffered spatial split](docs/strict_views/README.zh-CN.md) with 82 training scenes, 50 historical test scenes and at least 20 m of separation along X.
-
-### Recompute the transfer results
-
-Run these commands from the repository root with Python 3.11 or later and NumPy. The archived predictions and trajectories are included. No GPU, dataset download or model weights are needed.
-
-```bash
-python -m strict_views.transfer_report
-python -m strict_views.path_report
-python -m strict_views.verify_transfer
+```powershell
+./run_backbone_study.ps1 -Stage verify -Python python
+./run_backbone_study.ps1 -Stage recount -Python python
 ```
 
-On PowerShell, `./run_gate_transfer.ps1` runs all three checks.
+The [study guide](docs/backbone_study/README.md) includes Python commands for other platforms, an example of the streaming API and the full GPU workflow. Download [explorer.html](docs/backbone_study/explorer.html) and open it locally to browse 448 paired comparisons. Each selection shows the population, model roles and paired effects.
 
-## Features
+## 1. Reconstructing active recognition on UEVAVD
 
-- **Active viewing environment:** 605 discrete viewpoints per scene, six movement directions, 10–40 m step lengths, and a STOP action.
-- **Scene decomposition:** actual SAM inference with bounding box and point prompts preserves target RGB while replacing surrounding segmented regions with reproducible random grayscale values.
-- **Observation memory:** a GRU encodes the causal observation sequence within each episode; online and target hidden states are reconstructed from complete episode prefixes during training.
-- **Policy learning:** Double DQN with value, direction advantage, and step length advantage branches, valid action masking, and explicit movement and decision costs.
-- **Ablation studies:** controlled comparisons with and without SAM or GRU under the same classifier, starting viewpoints, rewards, and action budget.
-- **Auditable experiments:** five random seeds, fixed final checkpoints, training/test curves, paired statistics, full trajectory exports, and independent verification.
-- **Visualization:** offline HTML reports, viewing trajectories, success/failure examples, SAM previews, and generalization gap plots.
+The [original dataset](https://github.com/Leo000ooo/UEVAVD_dataset) contains 150 simulated scenes × 605 viewpoints = **90,750 annotated views**, plus 3,025 isolated vehicle images in `train_605`. Each of the five classes uses one vehicle asset. Given the annotated box, the system observes a crop, moves 10–40 m along one of six directions or stops. Five moves allow up to six observations. This setup measures recognition across viewpoints and backgrounds of the same vehicles.
 
-Viewpoint changes are simulated using an offline multiview dataset. Unreal Engine and AirSim are not required to run the project.
-
-## Method
-
-```mermaid
-flowchart LR
-    A[Current RGB view and target bbox] --> B[SAM scene decomposition]
-    B --> C[Frozen ResNet50 encoder]
-    A --> D[Original target crop and ResNet18 classifier]
-    C --> E[Image and bbox feature fusion]
-    E --> F[GRU observation memory]
-    F --> G[Value / direction / step length Q branches]
-    G --> H[Valid action selection]
-    H --> I[Move or STOP]
-    I --> A
-    D --> J[Recognition metrics and environment rewards]
-```
-
-SAM images are used only by the **policy encoder**. Recognition results and rewards for every policy come from the same frozen classifier applied to **target crops from the original images**. Policies do not access ground truth classes, scene IDs, or classifier scores from unvisited viewpoints. Ground truth classes are used for training rewards and evaluation; ground truth bounding boxes provide the known target location.
+We implemented MAP with a branching Q-network and added two controls independently. SAM separates the scene into regions for the movement policy. A GRU carries observations across steps. The original RGB crop supplies the recognition score throughout the policy comparison.
 
 | Policy | Policy input | GRU | Action selection |
 |---|---|---|---|
@@ -103,11 +51,9 @@ SAM images are used only by the **policy encoder**. Recognition results and rewa
 | SAM-MAP | SAM-decomposed RGB and bbox | No | Learn direction, step length, and stopping |
 | IBE-MAP | SAM-decomposed RGB and bbox | Yes | Learn direction, step length, and stopping |
 
-The 2048-dimensional image features are projected to 512 dimensions and concatenated with a 32-dimensional bbox embedding. Memory policies process the resulting 544-dimensional features with a single-layer GRU of hidden size 544, followed by a projection to a 512-dimensional state. See the [environment protocol](map_baseline/PROTOCOL.md) and [SAM/GRU protocol](ibe_map/PROTOCOL.md) for implementation details; these supporting documents are currently in Chinese.
+### Policies on the original split
 
-## Results across five random seeds
-
-These are results from the completed local experiments, reported as **mean ± sample standard deviation** across five seeds. Each policy is evaluated on the same 25 hard scenes × 605 starting viewpoints, giving 15,125 episodes per seed.
+Each seed covers 15,125 starts in 25 hard scenes. Values are means ± sample standard deviations across five seeds. Stationary and Sweep are deterministic.
 
 | Policy | Accuracy (%) ↑ | Mean discounted return ↑ | Mean travel distance (m) ↓ |
 |---|---:|---:|---:|
@@ -119,39 +65,108 @@ These are results from the completed local experiments, reported as **mean ± sa
 | SAM-MAP | 90.14 ± 0.81 | 0.3182 ± 0.0018 | 14.96 ± 0.95 |
 | IBE-MAP | **90.54 ± 0.93** | 0.3259 ± 0.0042 | 14.01 ± 1.42 |
 
-Stationary and Sweep are deterministic references, rather than five independent training runs. Random varies across evaluation seeds; the four learned policies vary across training seeds. Travel distance measures movement cost and should be interpreted together with accuracy and return.
+### Movement, memory and the final decision
 
-IBE-MAP has the highest mean accuracy among the four learned policies, while Sweep has the highest accuracy overall. The paired IBE-MAP−MAP accuracy difference is **+1.43 percentage points**, with a **95% t interval of [+0.29, +2.56]**. The paired return difference is +0.00124, with an interval of [−0.00372, +0.00619], which includes zero. Memo-MAP has the highest mean return. These results do not establish that SAM+GRU consistently outperforms the baselines on every metric.
+Across seeds 42–46, IBE-MAP gained **1.43 points** over MAP [0.29, 2.56] and traveled 2.98 m farther on average. Sweep reached 92.33% at 30.21 m. Memo-MAP earned the highest discounted return. The trade-off motivated a supervised estimate of whether one more move would pay off.
 
-Seeds are `42, 43, 44, 45, 46`. The 20 formal training runs each request 300,000 episodes and completed 6,000,364 episodes in total. Original independent verification records cover 440 curve points, 135 final metric groups, and 3,630,000 final evaluation trajectories. There are only five seeds, and paired comparisons are not corrected for multiple testing. Intervals describe training randomness under the fixed scenes and upstream models.
+With a 40 m cap, the [gain-based policy](docs/active_evidence/report.md) traveled 14.51 m and scored 90.70% using its final view. A gate that could keep, replace or combine observations reached **91.84% on exactly the same paths**. Jointly choosing motion and evidence reached 91.66% at 12.35 m. The [binary gate ablation](docs/active_evidence_ablations/FINDINGS.md) put the extra benefit of a fusion action at +0.037 points [−0.016, +0.090].
 
-![Hard split recognition accuracy curves](docs/results/curve_hard_accuracy.png)
+<details>
+<summary>Policy training curves, end-to-end controls and experiment records</summary>
 
-![Hard split discounted return curves](docs/results/curve_hard_return_mean.png)
+![Hard accuracy](docs/results/curve_hard_accuracy.png)
+![Discounted return](docs/results/curve_hard_return_mean.png)
 
-The repository includes a [machine-readable statistical summary](docs/results/metrics.json), [raw curve data](docs/results/curves.json), and [result file notes](docs/results/README.md). The full statistical procedure is documented in [MULTISEED.md](ibe_map/MULTISEED.md). The notes and detailed protocol are currently in Chinese. Large trajectory files, models, and observation caches are excluded from Git and can be regenerated using the workflow below.
+The [five-seed archive](docs/results/README.md) covers 20 training runs and 3,630,000 evaluation trajectories. The [seed-42 end-to-end MAP comparison](docs/e2e_map_reference/README.md) raised hard accuracy from 90.02% to 91.99% at 300k episodes. The [5k-episode SAM+GRU pilot](docs/gru_quick_reference/README.md) reached 87.54% versus 85.42% on hard and 84.46% versus 86.45% on simple.
 
-## Budgeted observation value and evidence gating
+[MAP](map_baseline/PROTOCOL.md) · [SAM / GRU](ibe_map/PROTOCOL.md) · [Multi-seed](ibe_map/MULTISEED.md) · [Budgeted observation](active_evidence/README.md) · [Ablations](docs/active_evidence_ablations/report.md)
 
-A new supervised stage learns **when another observation is worth its movement cost** and whether to **retain, replace, or fuse** visual evidence. Development uses 90 training scenes and a separate 10-scene internal validation set; frozen choices are followed by full 100-scene retraining across five seeds. All comparisons enforce the same 0/10/20/40/60 m distance caps and also report actual distance.
+</details>
 
-On the hard benchmark with a **40 m cap**, gain-based movement with final-view recognition achieves **90.70%** at **14.51 m** average travel. A learned evidence gate on the **exact same paths** achieves **91.84%**. The joint gain-and-gate controller achieves **91.66%** at **12.35 m**. At a 60 m cap, the corresponding gated readouts reach **93.72%** and **93.58%**, with mean travel **17.77 m** and **14.93 m**. These are fixed-scene five-seed means, not equal-realized-distance claims.
+## 2. Auditing backgrounds and camera positions
 
-The experiment independently verifies **4,537,500 episodes** across 300 rollout artifacts, including budget constraints and all per-step gate choices. See the [method and runnable workflow](active_evidence/README.md), [predeclared protocol](active_evidence/PROTOCOL.md), [results and paired statistics](docs/active_evidence/report.md), and [earlier evidence-fusion diagnostic](diagnostics/README.md). Run `python -m active_evidence.experiment` followed by `python -m active_evidence.verify` and `python -m active_evidence.report`, or use `run_active_evidence.ps1`.
+The scene ranges in Table I of the preprint overlap. We assigned each block of 30 scenes to 20 train, five simple and five hard scenes. The [audit](docs/leakage_audit/README.zh-CN.md) then found two ways a model could exploit the evaluation design.
 
-The method predicts one-step benefit, uses frozen upstream models and GT boxes, and changes the learning objective relative to the historical RL reference. The simple/hard benchmarks were previously inspected during exploratory diagnosis; these results do not establish untouched-scene generalization or state-of-the-art performance.
+- **Repeated backgrounds.** Six train–simple scene pairs showed nearly identical backgrounds. All 3,630 aligned image pairs had an outside-box RMSE below 5 on an 8-bit scale. The vehicles belonged to different classes. We kept all 50 test scenes and set aside 18 related training scenes, leaving 82 for training.
+- **Location shortcuts.** On matched training sizes at seed 42, camera coordinates and box geometry alone scored 89.32% on visible hard frames with random positions. With a buffered X split, accuracy fell to 27.12%. RGB crop accuracy changed from 94.51% to 87.45%.
 
-Follow-up ablations reuse the 90/10/100 scene protocol and seeds 42–46; full-feature controls exactly reproduce the original checkpoints. On matched hard-40 m trajectories, the three-way gate improves over the binary gate by 0.037 pp (95% CI [−0.016, +0.090]), which does not establish that fusion is necessary. See the [ablation findings](docs/active_evidence_ablations/FINDINGS.md) and [report](docs/active_evidence_ablations/report.md); run `run_active_evidence_ablations.ps1`. The no-embedding condition retains frozen classifier probabilities, bbox and position.
+The [three spatial folds](docs/strict_views/README.zh-CN.md) keep training and test X coordinates at least 20 m apart. The classifier, movement policy and evidence selector follow the same spatial partition. The evidence selection experiments below use these folds.
 
-## End-to-end ResNet50 comparison
+![Buffered spatial folds](docs/backbone_study/figures/split.png)
 
-The completed 300,000-episode reference is **seed-42 MAP**, with a matched BF16 frozen MAP control. At the user's request, all other nine full end-to-end jobs, including SAM+GRU, were cancelled; completed frozen runs are retained. See the [MAP completion record](e2e_map/CURRENT.md) and [verified MAP reference](docs/e2e_map_reference/README.md). This single-seed MAP result cannot establish stable improvement or determine the effect on SAM+GRU. The [original full protocol](e2e_map/README.md) is preserved separately.
+## 3. Why agreement with the Pickup rule changed
 
-The completed E2E run reached 300,005 episodes with no AMP-skipped updates. Compared with its matched frozen control, simple accuracy was 95.00% versus 91.06%, and hard accuracy was 91.99% versus 90.02%. Hard discounted return rose from 0.3253 to 0.3562, while distance rose slightly from 11.96 m to 12.16 m. All 211,750 evaluation trajectories passed independent verification. [Execution optimizations and short GPU tests](e2e_map/PERFORMANCE.md) are recorded separately from these policy results.
+The Pickup rule keeps the stored label when a new, conflicting prediction is Pickup. Agreement with the learned gate fell from **97.90% to 72.19%** after rebuilding the split. Agreement counts matching actions, including shared mistakes. On strict hard paths the gate reached 77.70% accuracy and the latest visible view reached 76.99%.
 
-A [small SAM+GRU continuation](e2e_map/GRU_QUICK.md) completed on 2026-10-24 uses seed 42 and 5,000 episodes per arm. E2E versus matched frozen hard accuracy is **87.54% versus 85.42%**, return **0.2849 versus 0.2691**, and distance **12.58 versus 13.55 m**. Simple accuracy is lower (**84.46% versus 86.45%**), so improvement is mixed. GRU parameter-update checks and **90,750 trajectories** passed verification. The compressed exploration schedule and short budget prevent a fair comparison with the 300k MAP above; see the [short-run report](docs/gru_quick_reference/README.md).
+1. **The conflicts changed.** On identical paths, ResNet18 and ResNet50 gates agreed with the rule on 72.19% and 82.51% of their respective conflicts. Matching 6,072 starts with conflicts under both classifiers reduced the gap from 10.32 to 3.84 points. Only 2,186 shared the same ordered labels at the same step. [Paired events](docs/conflict_pairs/README.zh-CN.md)
+2. **The supervision changed.** On fixed evaluation inputs with strict training scores, switching the classifier that supplied correctness labels moved agreement from 78.36% to 72.19%. [Training ablations](docs/gate_shift/README.zh-CN.md)
+3. **The transfer gain concentrated in one class.** Sorting probabilities improved ResNet18 → ResNet50 gate transfer by 1.66 points. Hatchback accounted for 2,003 of 2,259 net corrections (88.7%). Excluding it left +0.24 points [−0.25, +0.77]. [Controller transfer](docs/gate_transfer/README.zh-CN.md) · [Class analysis](docs/reliable_gate/README.zh-CN.md)
 
-## Installation
+### Can disagreement tell us how much to trust a view?
+
+Reducing [verifier detail](docs/rq4/README.zh-CN.md) from 128 to 16 pixels cost the verifier 4.99 points and fusion 1.03. Across five equally weighted resolutions, [score-based routing](docs/adaptive_fusion/README.zh-CN.md) reached 81.824%, a fitted constant 81.849% and sharpness alone 82.137%. Under [equal-area masks](docs/semantic_evidence/README.zh-CN.md), direct addition reached 82.289% and the extended spatial model 82.051%. We therefore used direct addition as the common reference for the backbone study.
+
+## 4. Four visual backbones on identical paths
+
+We replayed the ResNet18 controller (`active18`, 40 m) on 20 hard scenes excluding true Hatchback. Each of 12,100 starts contributes three target seeds (42–44), giving **36,300 path records**. The gate study crosses three source seeds with three target seeds. We resampled 19 background groups together across methods 10,000 times. All five output classes stay available during five-way scoring.
+
+### Fixed proposals
+
+The [primary experiment](docs/backbone_study/PLAN.md) keeps the historical ResNet50 V1 proposals fixed. A frozen encoder maps each crop to a unit vector. A class-balanced ridge head scores all labels, with temperature calibrated on held-out backgrounds. When two labels conflict, the gate supplies an accept-minus-keep score and the verifier supplies the mean logit difference across both views. Their sum decides which label to keep. The table averages terminal accuracy over center and corner masks covering 25% of the verifier input.
+
+| Verifier | Verifier alone | Direct sum | Joint weighting | Direct sum vs V2 (pp) |
+|---|---:|---:|---:|---:|
+| ResNet50 V2 | 82.784% | 82.656% | 82.958% | — |
+| ConvNeXt-Tiny | 82.791% | **82.826%** | **83.037%** | +0.171 [−0.053, +0.452] |
+| Swin-T | 82.544% | 82.788% | 82.942% | +0.132 [−0.024, +0.314] |
+| DINOv2 ViT-S/14 | 81.090% | 82.213% | 82.277% | −0.443 [−0.842, −0.065] |
+
+V2 denotes TorchVision ImageNet-1K V2 weights. DINOv2 uses the model without registers and a 126-pixel resize of the same 128-pixel crop. ConvNeXt led V2 in eight of nine seed pairs. The background interval includes zero. At 5,663 first conflicts with exactly one correct candidate, retaining a center-masked second source of evidence alongside the clear view improved ConvNeXt selection by 6.98 points.
+
+### Changing the upstream classifier
+
+![Rows are upstream classifiers and columns are verifiers](docs/backbone_study/figures/matrix.png)
+
+Rows choose the classifier that proposes labels. Columns choose the verifier. With clean inputs and the common training recipe, changing both roles from V2 to Swin-T raised accuracy from **84.18% to 90.95%**. Newly covered paths contributed +9.03 points, lost coverage cost 2.81 and paths covered by both contributed +0.55. The [DINOv2 training control](docs/backbone_study/OPTIMIZATION.md) raised its diagonal result from 29.27% to 78.81% by assigning separate learning rates to the encoder and head.
+
+## 5. Recovering a class that no view ranked first
+
+For each path, we averaged ConvNeXt logits over distinct visible viewpoints. We then took the highest score either among labels proposed at least once or among all five labels. The same scores determine both predictions. Coverage measures how often the correct class appeared among the proposals.
+
+| Proposer | Coverage | Restricted | All five | Change (pp) |
+|---|---:|---:|---:|---:|
+| ResNet50 V1 | 83.75% | 83.13% | 91.30% | +8.17 [+5.99, +10.43] |
+| Swin-T | 91.95% | 91.12% | 91.30% | +0.185 [−2.082, +2.441] |
+
+With historical proposals, expansion corrected 4,420 errors and introduced 1,453, a net **2,967 additional correct decisions**. All 19 background groups improved. Gains were +8.12 points for Pickup, +14.42 for Sedan, +4.33 for Sportscar and +5.82 for SUV. On 15,625 paths with multiple visible viewpoints, a separate comparison found a 5.02-point gain from pooling over the last view.
+
+## 6. Training for detail loss in both branches
+
+After examining the model grid, we combined Swin-T mean log probabilities with ConvNeXt-Tiny mean logits over all five classes. Clean accuracy reached **95.17%** on the four-class evaluation population and **94.93%** across all hard scenes. When both branches received degraded images, we refit only the verifier head with equal weight on clean, 32-pixel and 8-pixel inputs.
+
+| Detail on both branches | Clean training | Mixed training | Change (pp) |
+|---|---:|---:|---:|
+| 128 px | 95.17% | 94.98% | −0.20 [−0.66, +0.22] |
+| 64 px | 90.56% | 92.69% | +2.12 [+0.80, +3.58] |
+| 32 px | 80.43% | 91.72% | +11.29 [+7.35, +15.76] |
+| **16 px** | **51.06%** | **78.99%** | **+27.94 [+23.37, +32.17]** |
+| 8 px | 20.68% | 65.33% | +44.65 [+35.24, +54.17] |
+
+The head never saw 16-pixel inputs during fitting. At this resolution all 16 backbone pairings improved. Swin-T with ConvNeXt gained 24.50, 27.86 and 31.46 points across the three seeds. Recalibrating temperature alone reached 51.64%. Updating the coefficients alone reached 79.11%. The [resolution controls](docs/backbone_study/RESOLUTION.md) trace most of the improvement to what the verifier learned from degraded crops.
+
+![Resolution response](docs/backbone_study/figures/resolution.png)
+
+The replay holds routes fixed so every method sees the same evidence. Both evaluation panels informed development. A new test of transfer would reserve unseen vehicle instances and backgrounds, generate boxes with a detector, and let each controller choose its own route alongside fixed-path replay.
+
+## 7. Code and reproduction paths
+
+- [Movement environment](map_baseline/) · [SAM and memory](ibe_map/) · [End-to-end controls](e2e_map/) · [Observation value](active_evidence/)
+- [Spatial split and gates](strict_views/) · [Backbones and streaming inference](strict_views/backbones/) · [Checksums](docs/backbone_study/checksums.json)
+
+<details>
+<summary>From raw images to the original five-seed policy comparison</summary>
+
+### Installation
 
 Python 3.12 and an NVIDIA CUDA environment compatible with your PyTorch installation are recommended. Use a GPU for full SAM preprocessing and the five-seed experiments. Dependency files specify minimum versions rather than a cross-platform lockfile; the original experiments used Python 3.12 and PyTorch `2.14.0+cu130`. Fixed seeds do not guarantee identical results across hardware.
 
@@ -168,9 +183,9 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements-ibe.txt
 ```
 
-If you need a specific CUDA build, install a compatible PyTorch build first, then the remaining dependencies. The project implements ResNet18/ResNet50 locally and includes a subset of SAM model source files. The torchvision, transformers, and segment-anything pip packages are not required.
+If you need a specific CUDA build, install a compatible PyTorch build first, then the remaining dependencies. The original policy workflow implements ResNet18/ResNet50 locally and includes a subset of SAM model source files. The torchvision, transformers, and segment-anything pip packages are not required.
 
-## Dataset preparation
+### Dataset preparation
 
 Download the multiview images and `train_605` using the links in the [official UEVAVD dataset repository](https://github.com/Leo000ooo/UEVAVD_dataset). Extract and arrange them as follows:
 
@@ -195,13 +210,13 @@ UEVAVD contains synthetic images of five vehicle classes: Hatchback, Pickup, Sed
 
 Each block of 30 scenes for a vehicle class is split into 20/5/5 scenes, giving **100 train / 25 simple / 25 hard** scenes. Exact scene lists are defined in `map_baseline.environment`. Coordinates follow AirSim NED: `z < 0`, altitude is `-z`, and ascending decreases z. An empty bbox indicates an invisible target, whose classifier output is Unknown.
 
-Raw images, the dataset paper PDF, and model weights are not distributed with this repository. Dataset and upstream weight usage remains subject to the terms of their respective sources.
+Raw images, the dataset paper PDF, and full backbone weights are not distributed with this repository. Dataset and upstream weight usage remains subject to the terms of their respective sources.
 
-## Reproduce the experiments
+### Reproduce the experiments
 
 Run these commands from the repository root in the activated Python environment. The first run needs internet access to download official ImageNet and SAM pretrained weights. Prepare the dataset before starting.
 
-### 1. Train the classifier and prepare original-view caches
+#### 1. Train the classifier and prepare original-view caches
 
 ```bash
 python demo/classifier.py --epochs 8
@@ -210,7 +225,7 @@ python -m map_baseline.features
 
 The classifier uses an 80%/20% training/validation split within each class of `train_605`. This internal validation set contains neighboring unoccluded views and does not measure generalization to independent scenes. The trained classifier is then frozen and shared by all policies.
 
-### 2. Prepare SAM, scene decomposition, and policy features
+#### 2. Prepare SAM, scene decomposition, and policy features
 
 ```bash
 python ibe_map/bootstrap_sam.py
@@ -219,7 +234,7 @@ python -m ibe_map.features --batch-size 1
 
 SAM uses the official pretrained ViT-B checkpoint. The bootstrap script verifies the pinned model source against `third_party/segment_anything/SOURCE.json`, downloads weights, and records their hash. A batch size of 1 reduces GPU memory usage; increase it if your device allows. Preprocessing covers 150 × 605 = 90,750 observations, reuses valid caches, and can resume scene decomposition from completed batches.
 
-### 3. Run the existing regression checks
+#### 3. Run the existing regression checks
 
 ```bash
 python -m unittest map_baseline.test_environment ibe_map.test_recurrence ibe_map.test_sam ibe_map.test_sam_attention ibe_map.test_snapshots ibe_map.test_multiseed
@@ -227,7 +242,7 @@ python -m unittest map_baseline.test_environment ibe_map.test_recurrence ibe_map
 
 Checks cover environment boundaries and rewards, causal GRU prefixes and episode resets, SAM randomization, attention equivalence, checkpoints, and statistics across seeds. This command does not run full training or trajectory evaluation.
 
-### 4. Train and evaluate across five seeds
+#### 4. Train and evaluate across five seeds
 
 ```bash
 python -m ibe_map.multiseed --stage all
@@ -242,16 +257,16 @@ On Windows, after preparing the data and caches above, you can also use the Powe
 ```powershell
 .\run_multiseed.ps1 -Python (Get-Command python).Source
 
-# For separate stages, run train / curves / final / summarize in order
+## For separate stages, run train / curves / final / summarize in order
 .\run_multiseed.ps1 -Stage train -Python (Get-Command python).Source
 
-# Rebuild plots from an existing summary.json
+## Rebuild plots from an existing summary.json
 .\run_multiseed.ps1 -Stage report -Python (Get-Command python).Source
 ```
 
 The scripts' default Python path comes from the original experiment machine. Pass `-Python` explicitly on other machines. Use a new `--out` / `-Out` directory when changing seeds, budgets, source code, or caches to avoid mixing experiment identities. Interrupted training jobs restart from initialization; exact continuation from optimizer state is not implemented.
 
-### 5. Run the lightweight heuristic demo
+#### 5. Run the lightweight heuristic demo
 
 After training the classifier, you can first run a smaller demonstration:
 
@@ -261,7 +276,7 @@ python demo/run_demo.py
 
 The default report is `output/demo/report.html`. This demo compares Stationary, Random, and Sweep without SAM, GRU, or learned policies. Its starting viewpoints and decision conventions differ from the main experiment. Historical notes are preserved in [README-DEMO.md](README-DEMO.md), in Chinese; those results are not directly comparable with the five-seed table above.
 
-## Experimental protocol and outputs
+### Experimental protocol and outputs
 
 The action set contains 24 movement actions and one STOP action. Invalid boundary-crossing actions are masked before selection. An episode allows at most five decisions; the fifth decision may still move before termination, so up to six observation positions can be visited. The discount factor is 0.9. Terminal success earns +0.5 and failure earns −0.5; nonterminal steps incur −0.1, with an additional −0.02 per 10 m traveled. Success requires a visible target, a correct top-1 prediction, and a true-class score strictly above 0.2.
 
@@ -283,35 +298,13 @@ Training uses Adam at `1e-4`, batch size 256, 64 parallel environments, a replay
 
 Caches and checkpoints validate the classifier, encoder, SAM, data location, preprocessing, and file hashes. Rebuild caches and experiment outputs after relocating data or changing preprocessing. Example trajectories are selected after evaluation for interpretation; the main table uses all shared starting viewpoints.
 
-## Repository structure
+</details>
 
-```text
-demo/                         Classifier and historical heuristic demo
-map_baseline/                 Discrete environment, MAP, feature caches, and tests
-ibe_map/                      SAM, GRU, ablations, multiseed experiments, and verification
-e2e_map/                      Trainable ResNet50, matched BF16 controls, and audited comparison
-third_party/segment_anything/ Pinned SAM model source, provenance, and license
-docs/results/                 Published statistics and curves
-docs/e2e_map_reference/       Verified single-seed MAP reference and short performance tests
-requirements-*.txt            Dependencies for each experiment stage
-run_*.ps1                     Windows experiment runners
-README.md                     English documentation (default)
-README.zh-CN.md               Simplified Chinese documentation
-README-DEMO.md                Historical demo notes
-```
-
-## Reproduction scope and limitations
-
-- **SAM is not fine-tuned:** the available dataset copy lacks pixel-level target segmentation annotations, and the authors' fine-tuned weights were not available. The project uses official pretrained ViT-B and does not report segmentation accuracy against ground truth masks.
-- **Backbone training is reported separately:** the historical results above use frozen ResNet50 features. The end-to-end comparison trains ResNet50 while keeping pretrained BatchNorm running statistics fixed. Both experiments share the same frozen ResNet18 recognition outputs.
-- **Target boxes are given:** dataset ground truth bounding boxes replace online detection and tracking.
-- **Motion is offline and discrete:** the environment does not simulate flight dynamics, collisions, energy consumption, or localization errors. Path length is the Euclidean distance of grid movements.
-- **Some details are implementation choices:** Q-branch composition, SAM surrounding-point sampling, and cached randomization are explicitly documented local choices and are not claimed to match the authors' unpublished implementation exactly.
-- **Statistical scope is limited:** five-seed intervals do not estimate uncertainty from new scenes, classifier retraining, or SAM fine-tuning, and do not replace real flight validation.
-
-The [MAP protocol](map_baseline/PROTOCOL.md), [SAM/GRU protocol](ibe_map/PROTOCOL.md), and [five-seed notes](ibe_map/MULTISEED.md) preserve the experimental rationale in Chinese. Single-seed descriptions in the first two protocols refer to historical stages. The current main results are those in this README and the five-seed notes.
+Full backbone training builds on these caches, strict pixels, gate transfer features and fusion records. Follow [Rebuild from images](docs/backbone_study/README.md#rebuild-from-images) to prepare the vision and fitting environments before running the `images` or `all` stage of the [PowerShell runner](run_backbone_study.ps1).
 
 ## References and attribution
+
+[Journal article](https://doi.org/10.1109/LRA.2025.3566604) · [Methods and bibliography](docs/backbone_study/REPORT.md#24-sources-and-relation-to-prior-work)
 
 This project builds on UEVAVD by Jiang et al.: [arXiv v1 paper](https://arxiv.org/abs/2411.04348v1) and [official dataset repository](https://github.com/Leo000ooo/UEVAVD_dataset). Please cite the original paper when using UEVAVD.
 
